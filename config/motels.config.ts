@@ -1121,8 +1121,8 @@ export const motelsConfig: MotelsConfigMap = {
         dark: '/assets/unique/logo-dark.webp',
       },
       heroImages: [
-        '/assets/unique/suite-jacuzzi-vip/room-1.webp',
-        '/assets/unique/suite-pool/room-2.webp',
+        '/assets/unique/suite-jacuzzi-vip/principal.webp',
+        '/assets/unique/suite-pool/principal.webp',
         '/assets/unique/suite-unique-plus/principal.webp',
         '/assets/unique/suite-soft/principal.webp',
       ],
@@ -1143,6 +1143,9 @@ export const motelsConfig: MotelsConfigMap = {
           '/assets/unique/suite-soft/principal.webp',
           '/assets/unique/suite-soft/room-1.webp',
           '/assets/unique/suite-soft/room-2.webp',
+          '/assets/unique/suite-soft/room-3.webp',
+          '/assets/unique/suite-soft/room-4.webp',
+          '/assets/unique/suite-soft/room-5.webp',
         ],
         price: 45, // Lowest price (fractional weekday)
         rating: 5,
@@ -1158,6 +1161,9 @@ export const motelsConfig: MotelsConfigMap = {
         image: '/assets/unique/suite-unique/principal.webp',
         images: [
           '/assets/unique/suite-unique/principal.webp',
+          '/assets/unique/suite-unique/room-1.webp',
+          '/assets/unique/suite-unique/room-2.webp',
+          '/assets/unique/suite-unique/room-3.webp',
         ],
         price: 49, // Lowest price (fractional weekday)
         rating: 5,
@@ -1174,8 +1180,6 @@ export const motelsConfig: MotelsConfigMap = {
         images: [
           '/assets/unique/suite-unique-plus/principal.webp',
           '/assets/unique/suite-unique-plus/room-1.webp',
-          '/assets/unique/suite-unique-plus/room-2.webp',
-          '/assets/unique/suite-unique-plus/room-3.webp',
         ],
         price: 55, // Lowest price (fractional weekday)
         rating: 5,
@@ -1188,11 +1192,17 @@ export const motelsConfig: MotelsConfigMap = {
       {
         id: 'jacuzzi-vip',
         name: 'Suite Jacuzzi VIP',
-        image: '/assets/unique/suite-jacuzzi-vip/room-1.webp',
+        image: '/assets/unique/suite-jacuzzi-vip/principal.webp',
         images: [
-          '/assets/unique/suite-jacuzzi-vip/room-1.webp',
           '/assets/unique/suite-jacuzzi-vip/principal.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-1.webp',
           '/assets/unique/suite-jacuzzi-vip/room-2.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-3.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-4.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-5.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-6.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-7.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-8.webp',
         ],
         price: 79, // Lowest price (fractional weekday)
         rating: 5,
@@ -1221,11 +1231,17 @@ export const motelsConfig: MotelsConfigMap = {
       {
         id: 'pool',
         name: 'Suite Pool',
-        image: '/assets/unique/suite-pool/room-2.webp',
+        image: '/assets/unique/suite-pool/principal.webp',
         images: [
-          '/assets/unique/suite-pool/room-2.webp',
           '/assets/unique/suite-pool/principal.webp',
           '/assets/unique/suite-pool/room-1.webp',
+          '/assets/unique/suite-pool/room-2.webp',
+          '/assets/unique/suite-pool/room-3.webp',
+          '/assets/unique/suite-pool/room-4.webp',
+          '/assets/unique/suite-pool/room-5.webp',
+          '/assets/unique/suite-pool/room-6.webp',
+          '/assets/unique/suite-pool/room-7.webp',
+          '/assets/unique/suite-pool/room-8.webp',
         ],
         price: 185, // Lowest price (fractional weekday)
         rating: 5,
