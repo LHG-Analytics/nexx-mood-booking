@@ -11,6 +11,8 @@ import Footer from "@/components/Footer";
 import { PhotoLightbox } from "@/components/PhotoLightbox";
 import { getImageAlt } from "@/lib/imageAlt";
 import { useUnit } from "@/contexts/UnitContext";
+import { useMotel } from "@/contexts/MotelContext";
+import { bookingLinks } from "@/lib/booking";
 
 interface Suite {
   id: string;
@@ -72,6 +74,7 @@ const amenityIcons: Record<string, React.ComponentType<{ className?: string }>> 
 
 export default function SuiteDetailsClient({ suite }: { suite: Suite }) {
   const { t, locale, language } = useLanguage();
+  const booking = bookingLinks(useMotel(), locale, suite.id);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
   const thumbnailRefs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -377,6 +380,30 @@ export default function SuiteDetailsClient({ suite }: { suite: Suite }) {
                   </div>
                 </div>
               </motion.div>
+
+              {/* Online booking, only for motels with their own engine (Unique → Softo) */}
+              {booking && (
+                <div className="rounded-2xl border border-primary bg-gradient-to-br from-primary/10 to-primary/5 p-4 text-center shadow-xl sm:rounded-3xl sm:p-5 md:p-6">
+                  <h2 className="mb-2 text-lg font-bold text-foreground sm:mb-3 sm:text-xl">{t.suiteDetails.readyToBook}</h2>
+                  <p className="mb-4 text-sm text-muted-foreground">{t.suiteDetails.bookingEngineNote}</p>
+                  <div className="flex flex-col gap-3">
+                    {booking.now && (
+                      <a
+                        href={booking.now}
+                        className="w-full rounded-full bg-primary px-5 py-3 text-sm font-medium text-primary-foreground shadow-lg transition-shadow hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:text-base"
+                      >
+                        {t.suiteDetails.bookFractionalNow}
+                      </a>
+                    )}
+                    <a
+                      href={booking.schedule}
+                      className="w-full rounded-full border border-primary px-5 py-3 text-sm font-medium text-foreground transition-colors hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:text-base"
+                    >
+                      {t.suiteDetails.bookChooseDate}
+                    </a>
+                  </div>
+                </div>
+              )}
 
               {/* Book Now CTA - Commented out until booking link is ready */}
               {/* <motion.div

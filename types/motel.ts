@@ -189,6 +189,16 @@ export interface MotelConfig {
    * by unitId. Every suite then needs a unitId.
    */
   units?: MotelUnit[];
+  /**
+   * The motel's own online booking engine, if it has one. Links are
+   * {baseUrl}/{locale}/{unitSlug}/{suiteId}/go?period={fractionalPeriodId}
+   * (book now) and .../schedule (choose date and period).
+   */
+  booking?: {
+    baseUrl: string;
+    unitSlug: string;
+    fractionalPeriodId?: string;
+  };
 }
 
 /**

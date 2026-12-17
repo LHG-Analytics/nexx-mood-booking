@@ -52,9 +52,16 @@ export function getMotelIdFromHostname(hostname: string): MotelId {
 
   // Look up in domain map
   const motelId = DOMAIN_TO_MOTEL[cleanHostname];
+  if (motelId) return motelId;
+
+  // Hosts we don't know (e.g. a Vercel preview, *.vercel.app) can be pointed
+  // at one motel with PREVIEW_MOTEL. Production domains are all mapped above,
+  // so this never changes what a real domain serves.
+  const preview = process.env.PREVIEW_MOTEL;
+  if (preview && preview in motelsConfig) return preview as MotelId;
 
   // Default to mood if not found
-  return motelId || 'mood';
+  return 'mood';
 }
 
 /**
