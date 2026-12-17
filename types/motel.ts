@@ -3,7 +3,7 @@
  * Defines the structure for each motel's configuration
  */
 
-export type MotelId = 'mood' | 'yes' | 'calle8' | 'scape' | 'nexx' | 'aqua';
+export type MotelId = 'mood' | 'yes' | 'calle8' | 'scape' | 'nexx' | 'aqua' | 'unique';
 
 /**
  * Theme colors in HSL format (hue saturation lightness)
@@ -157,6 +157,8 @@ export interface MotelSEO {
   keywords: string[];
   organizationName?: string; // Group the motel belongs to, emitted as a Schema.org Organization
   googleSiteVerification?: string; // Search Console meta tag token for this motel's domain
+  /** Keep this motel out of search engines (robots noindex + robots.txt Disallow), e.g. while it is only on a test host */
+  noindex?: boolean;
   googleAnalytics?: string; // Google Analytics ID (e.g., G-HT367PH646)
   googleTagManager?: string; // Google Tag Manager ID (e.g., GTM-MD7LXG3S)
 }

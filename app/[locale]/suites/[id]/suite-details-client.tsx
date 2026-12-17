@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Star, ArrowLeft, Tv, Radio, Droplets, Wine, Users, Sofa, Bath, Frame, Cross, ZoomIn, ChevronLeft, ChevronRight, Lightbulb } from "lucide-react";
+import { Star, ArrowLeft, Tv, Radio, Droplets, Wine, Users, Sofa, Bath, Frame, Cross, ZoomIn, ChevronLeft, ChevronRight, Lightbulb, Car, Waves, Sparkles, Palette } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useCallback, useRef, useEffect } from "react";
@@ -64,6 +64,10 @@ const amenityIcons: Record<string, React.ComponentType<{ className?: string }>> 
   "MIRRORED CEILING": Frame,
   "BONDAGE CROSS": Cross,
   "MOOD LIGHTING": Lightbulb,
+  "PRIVATE GARAGE": Car,
+  "SWIMMING POOL": Waves,
+  "DISCO BALL": Sparkles,
+  "MODERN DECORATION": Palette,
 };
 
 export default function SuiteDetailsClient({ suite }: { suite: Suite }) {

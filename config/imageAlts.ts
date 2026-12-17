@@ -669,4 +669,85 @@ export const imageAlts: Record<string, Record<Language, string>> = {
     pt: 'Cama branca com vários travesseiros, pole dance, poltrona erótica vermelha e LED vermelho no teto',
     es: 'Cama blanca con varias almohadas, barra de pole, sillón erótico rojo y techo con LED rojo',
   },
+  // unique (photos from uniquemotel.com, Dec 2026)
+  '/assets/unique/suite-soft/principal.webp': {
+    en: 'Bed with disco-ball light dots under a black wave wall mural',
+    pt: 'Cama com pontos de luz de globo espelhado sob um mural de ondas pretas',
+    es: 'Cama con puntos de luz de bola disco bajo un mural de ondas negras',
+  },
+  '/assets/unique/suite-soft/room-1.webp': {
+    en: 'Bed in blue LED light beside a wood-panelled wall with vertical light strips',
+    pt: 'Cama sob luz LED azul ao lado de parede de madeira com faixas de luz verticais',
+    es: 'Cama con luz LED azul junto a una pared de madera con franjas de luz verticales',
+  },
+  '/assets/unique/suite-soft/room-2.webp': {
+    en: 'Bed and mini bar under a black and white wave wall, white lattice chairs',
+    pt: 'Cama e frigobar sob parede de ondas preto e branco, cadeiras brancas vazadas',
+    es: 'Cama y minibar bajo una pared de ondas blanco y negro, sillas blancas caladas',
+  },
+  '/assets/unique/suite-unique/principal.webp': {
+    en: 'Bed beside black curtains and a red accent wall',
+    pt: 'Cama ao lado de cortinas pretas e uma parede vermelha',
+    es: 'Cama junto a cortinas negras y una pared roja',
+  },
+  '/assets/unique/suite-unique-plus/principal.webp': {
+    en: 'Bed with wooden headboard under an orange and blue abstract mural',
+    pt: 'Cama com cabeceira de madeira sob um mural abstrato laranja e azul',
+    es: 'Cama con cabecero de madera bajo un mural abstracto naranja y azul',
+  },
+  '/assets/unique/suite-unique-plus/room-1.webp': {
+    en: 'Bed under a colourful abstract mural, pole and wooden vanity with basin',
+    pt: 'Cama sob mural abstrato colorido, pole dance e bancada de madeira com cuba',
+    es: 'Cama bajo un mural abstracto colorido, barra de pole y tocador de madera con lavabo',
+  },
+  '/assets/unique/suite-unique-plus/room-2.webp': {
+    en: 'Room with disco lights, glass shower, small table and chairs',
+    pt: 'Quarto com luzes de globo, box de vidro, mesa pequena e cadeiras',
+    es: 'Habitación con luces de bola disco, ducha de vidrio, mesa pequeña y sillas',
+  },
+  '/assets/unique/suite-unique-plus/room-3.webp': {
+    en: 'Jacuzzi and bed under black walls with large lettering and purple light',
+    pt: 'Jacuzzi e cama sob paredes pretas com letras grandes e luz roxa',
+    es: 'Jacuzzi y cama bajo paredes negras con letras grandes y luz morada',
+  },
+  '/assets/unique/suite-jacuzzi-vip/principal.webp': {
+    en: 'Bed beside a raised jacuzzi with a glass panel, pole and black wave wall',
+    pt: 'Cama ao lado de jacuzzi elevada com painel de vidro, pole dance e parede de ondas pretas',
+    es: 'Cama junto a un jacuzzi elevado con panel de vidrio, barra de pole y pared de ondas negras',
+  },
+  '/assets/unique/suite-jacuzzi-vip/room-1.webp': {
+    en: 'Jacuzzi behind glass, bed, pole and black and white wavy wall art',
+    pt: 'Jacuzzi atrás do vidro, cama, pole dance e arte de ondas preto e branco na parede',
+    es: 'Jacuzzi tras el vidrio, cama, barra de pole y arte de ondas blanco y negro en la pared',
+  },
+  '/assets/unique/suite-jacuzzi-vip/room-2.webp': {
+    en: 'Close-up of the white jacuzzi tub with a glass panel and grab bar',
+    pt: 'Detalhe da banheira de hidromassagem branca com painel de vidro e barra de apoio',
+    es: 'Detalle de la bañera de hidromasaje blanca con panel de vidrio y barra de apoyo',
+  },
+  '/assets/unique/suite-305/room-1.webp': {
+    en: 'Bed in a curved alcove with a blue and copper mural, pole, TV and glass shower',
+    pt: 'Cama em nicho curvo com mural azul e cobre, pole dance, TV e box de vidro',
+    es: 'Cama en un nicho curvo con mural azul y cobre, barra de pole, TV y ducha de vidrio',
+  },
+  '/assets/unique/suite-305/principal.webp': {
+    en: 'Bed with white pillows bathed in purple light and disco-ball dots',
+    pt: 'Cama com travesseiros brancos sob luz roxa e pontos de luz de globo',
+    es: 'Cama con almohadas blancas bajo luz morada y puntos de bola disco',
+  },
+  '/assets/unique/suite-pool/room-2.webp': {
+    en: 'Bed under a red and blue abstract mural, glass shower and pole behind',
+    pt: 'Cama sob mural abstrato vermelho e azul, box de vidro e pole dance ao fundo',
+    es: 'Cama bajo un mural abstracto rojo y azul, ducha de vidrio y barra de pole al fondo',
+  },
+  '/assets/unique/suite-pool/principal.webp': {
+    en: 'Bed with white pillows under an abstract mural and a glowing sphere lamp',
+    pt: 'Cama com travesseiros brancos sob mural abstrato e uma luminária de esfera acesa',
+    es: 'Cama con almohadas blancas bajo un mural abstracto y una lámpara de esfera encendida',
+  },
+  '/assets/unique/suite-pool/room-1.webp': {
+    en: 'Private indoor pool with clear water beside a wooden slat wall',
+    pt: 'Piscina privativa interna com água cristalina ao lado de parede de ripas de madeira',
+    es: 'Piscina privada interior con agua cristalina junto a una pared de listones de madera',
+  },
 };

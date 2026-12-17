@@ -54,6 +54,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         "x-default": `${baseUrl}/en-US`,
       },
     },
+    // Motels still on a test host stay out of search engines
+    ...(config.seo.noindex && { robots: { index: false, follow: false } }),
     // Only motels with a token get the tag, so it never leaks to another domain
     ...(config.seo.googleSiteVerification && {
       verification: { google: config.seo.googleSiteVerification },

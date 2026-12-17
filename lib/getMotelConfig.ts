@@ -38,6 +38,7 @@ const DOMAIN_TO_MOTEL: Record<string, MotelId> = {
   'scapemotel.local': 'scape',
   'nexxmotel.local': 'nexx',
   'aquamotel.local': 'aqua',
+  'uniquemotel.local': 'unique',
 };
 
 /**
