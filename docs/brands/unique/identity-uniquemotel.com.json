@@ -1,0 +1,1472 @@
+{
+  "source": "https://uniquemotel.com",
+  "extracted_at": "2026-12-17",
+  "agency": "Softo (per brief; same platform pattern as other Softo motel sites)",
+  "note": "Read-only extraction. No forms submitted, no login, no reservation started. Prices are what the public pages/API showed at extraction time and vary by day/time.",
+  "seo": {
+    "title_en": "UNIQUE Motel - The Best of Miami",
+    "description_en": "UNIQUE Motels is perfect for relaxing, having fun, and creating unforgettable memories.",
+    "title_pt": "UNIQUE Motel - O Melhor de Miami",
+    "description_pt": "UNIQUE Motels é perfeito para relaxar, se divertir e criar memórias inesquecíveis.",
+    "title_es": "UNIQUE Motel - El Mejor de Miami",
+    "description_es": "UNIQUE Motels es perfecto para relajarse, divertirse y crear recuerdos inolvidables.",
+    "og_image": null,
+    "robots": "noindex, nofollow, noarchive, nosnippet, noimageindex (site is set to NOT be indexed)",
+    "canonical_og_url": "https://uniquemotel.com",
+    "suite_page_title_pattern": "<Suite> - Unique Hialeah | UNIQUE Motel",
+    "languages": [
+      "en-US (default, / redirects to /en-US)",
+      "pt-BR",
+      "es-ES"
+    ],
+    "hreflang": [
+      {
+        "hreflang": "pt-BR",
+        "href": "https://uniquemotel.com/pt-BR"
+      },
+      {
+        "hreflang": "es-ES",
+        "href": "https://uniquemotel.com/es-ES"
+      }
+    ]
+  },
+  "logo": {
+    "best": "C:/Users/danil/AppData/Local/Temp/claude/ab2a811a15c1ddd0/7d186656-a2dd-4737-b427-fc2ea61da0cc/scratchpad/unique-brand/downloads/logo/unique-logo-header.svg",
+    "notes": "Logo is an inline SVG (viewBox 0 0 80 28), \"uniQUE\" wordmark with \"MOTEL\" small caps underneath and a dot/pin detail; all fills are white (#FFFFFF) - designed for dark backgrounds. Header and footer use the identical SVG (also on mobile). No dark/colored variant, no og:image, no web manifest. Only favicon 16x16 and 32x32 exist; the larger favicon/apple-touch-icon sizes declared in <head> return 404.",
+    "render_preview": "C:/Users/danil/AppData/Local/Temp/claude/ab2a811a15c1ddd0/7d186656-a2dd-4737-b427-fc2ea61da0cc/scratchpad/unique-brand/shots/logo-header-render.png"
+  },
+  "palette": {
+    "observed_computed": [
+      {
+        "hex": "#1D1B1D",
+        "role": "header background + hero/top section background (dark)",
+        "var": "--background-darker"
+      },
+      {
+        "hex": "#261D26",
+        "role": "footer background desktop",
+        "var": "--background-footer-desktop"
+      },
+      {
+        "hex": "#101820",
+        "role": "footer background mobile; primary-main (cookie ACCEPT button bg, BACK text, booking panel bg on suite page)",
+        "var": "--primary-main / --background-footer-mobile"
+      },
+      {
+        "hex": "#B4A2D1",
+        "role": "H1 / hero headline (italic) + suite title, header menu icon, links (Privacy Notice), carousel arrow circles; lavender accent",
+        "var": "--secondary-main / --inverted-default"
+      },
+      {
+        "hex": "#6844A3",
+        "role": "PRIMARY CTA button bg (\"RESERVE\"), suite tag, calendar selected day, checkbox, greeting text",
+        "var": "--background-button"
+      },
+      {
+        "hex": "#A331A0",
+        "role": "primary button hover (magenta)",
+        "var": "--background-button-hover"
+      },
+      {
+        "hex": "#4B1B6A",
+        "role": "secondary button bg (\"WAIT\" on suite cards)",
+        "var": "--background-button-secondary"
+      },
+      {
+        "hex": "#852FBC",
+        "role": "secondary button hover",
+        "var": "--background-button-hover-secondary"
+      },
+      {
+        "hex": "#E189DF",
+        "role": "pink accent (inverted-main, auth title)",
+        "var": "--inverted-main"
+      },
+      {
+        "hex": "#ED06E9",
+        "role": "scroll-into-view highlight (neon magenta)",
+        "var": "--background-scroll-into-view"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "booking cards bg, main content bg, text on dark",
+        "var": "--background-default / --neutral-white"
+      },
+      {
+        "hex": "#3F2A56",
+        "role": "default text color (text-high, dark purple), suite unit heading",
+        "var": "--text-high"
+      },
+      {
+        "hex": "#191C1A",
+        "role": "booking card titles/subtitles",
+        "var": "--text-booking-card-title"
+      },
+      {
+        "hex": "#705E70",
+        "role": "medium text (cookie banner text)",
+        "var": "--text-medium"
+      },
+      {
+        "hex": "#5A5A71",
+        "role": "low-emphasis text",
+        "var": "--text-low"
+      },
+      {
+        "hex": "#7857AD",
+        "role": "secondary hover",
+        "var": "--secondary-hover"
+      },
+      {
+        "hex": "#8C71B9",
+        "role": "inverted hover (arrow circle hover)",
+        "var": "--inverted-hover"
+      },
+      {
+        "hex": "#FF4B55",
+        "role": "error/destructive",
+        "var": "--error-main"
+      }
+    ],
+    "css_custom_properties_root": {
+      "--background-dark": "#fff",
+      "--background-light": "#f8f8fb",
+      "--background-paper": "#f7f9f7",
+      "--background-button": "#6844a3",
+      "--background-darker": "#1d1b1d",
+      "--background-darkest": "#1b1b1b",
+      "--background-default": "#fff",
+      "--background-lighter": "#dadee3",
+      "--background-suitetag": "#6844a3",
+      "--background-tablehead": "#f4f6f9",
+      "--background-menufilter": "#6844a3",
+      "--background-amenity-icon": "#5455a829",
+      "--background-button-hover": "#a331a0",
+      "--background-calendar-day": "#6844a3",
+      "--background-switch-track": "#ecb2f247",
+      "--background-checkbox-icon": "#6844a3",
+      "--background-footer-mobile": "#101820",
+      "--background-search-button": "#201018",
+      "--background-footer-desktop": "#261d26",
+      "--background-table-head-dark": "#64163c",
+      "--background-scroll-into-view": "#ed06e9",
+      "--background-suite-tag-banner": "#6844a3",
+      "--background-button-secondary": "#4b1b6a",
+      "--background-calendar-current-day": "#6844a3",
+      "--background-button-hover-secondary": "#852fbc",
+      "--background-booking-card": "#fff",
+      "--background-auth-field": "#fbf8fc",
+      "--destructive-main": "#ff4b55",
+      "--destructive-hover": "#ff8188",
+      "--destructive-active": "#d60d18",
+      "--destructive-default": "#ff4b55",
+      "--destructive-hover10": "#ba272714",
+      "--destructive-visited": "#5e38ba",
+      "--destructive-active20": "#a9232329",
+      "--destructive-disabled": "#1c1b1f1f",
+      "--destructive-inverted": "#fff",
+      "--divider-mobile": "#93259014",
+      "--divider-desktop": "#ffffff1a",
+      "--divider-menu-filter": "#93259014",
+      "--error-dark": "#c62828",
+      "--error-main": "#ff4b55",
+      "--error-light": "#ff4b55",
+      "--error-contrast-text": "#fff",
+      "--info-dark": "#01579b",
+      "--info-main": "#0288d1",
+      "--info-light": "#03a9f4",
+      "--info-contrast-text": "#fff",
+      "--inverted-main": "#e189df",
+      "--inverted-hover": "#8c71b9",
+      "--inverted-active": "#b4a2d1",
+      "--inverted-default": "#b4a2d1",
+      "--inverted-hover10": "#e088de14",
+      "--inverted-visited": "#d0c5eb",
+      "--inverted-active20": "#e088de29",
+      "--inverted-disabled": "#e1e3de61",
+      "--neutral-10": "#191c1a",
+      "--neutral-20": "#2e312e",
+      "--neutral-30": "#454744",
+      "--neutral-40": "#5d5f5c",
+      "--neutral-50": "#757874",
+      "--neutral-60": "#8f918d",
+      "--neutral-70": "#aaaca8",
+      "--neutral-80": "#c5c7c2",
+      "--neutral-90": "#e1e3de",
+      "--neutral-95": "#eff1ec",
+      "--neutral-99": "#fcfdfa",
+      "--neutral-black": "#010021",
+      "--neutral-white": "#fff",
+      "--primary-main": "#101820",
+      "--primary-hover": "#6844a3",
+      "--primary-light": "#010021",
+      "--primary-active": "#6844a3",
+      "--primary-default": "#101820",
+      "--primary-hover10": "#93259014",
+      "--primary-visited": "#6844a3",
+      "--primary-active20": "#93259029",
+      "--primary-disabled": "#1b1a1e1f",
+      "--primary-inverted": "#fff",
+      "--secondary-dark": "#010021",
+      "--secondary-main": "#b4a2d1",
+      "--secondary-hover": "#7857ad",
+      "--secondary-light": "#b4a2d1",
+      "--secondary-active": "#b4a2d1",
+      "--secondary-hover4": "#b4a2d114",
+      "--secondary-default": "#b4a2d1",
+      "--secondary-hover10": "#b4a2d114",
+      "--secondary-visited": "#5e38ba",
+      "--secondary-active20": "#b4a2d129",
+      "--secondary-disabled": "#1b1a1e1f",
+      "--secondary-inverted": "#fff",
+      "--secondary-contrast-text": "#fff",
+      "--state-info": "#2e5aac",
+      "--state-error": "#c5221f",
+      "--state-info-bg": "#eef2fa",
+      "--state-error-bg": "undefined",
+      "--state-success": "#287d3c",
+      "--state-warning": "#b95000",
+      "--state-success-bg": "#edf9f0",
+      "--state-warning-bg": "#fff4ec",
+      "--success-dark": "#1b5e20",
+      "--success-main": "#287d3c",
+      "--success-light": "#4caf50",
+      "--success-contrast-text": "#fff",
+      "--text-low": "#5a5a71",
+      "--text-high": "#3f2a56",
+      "--text-medium": "#705e70",
+      "--text-inverse": "#fff",
+      "--text-primary": "#101820",
+      "--text-auth-title": "#e189df",
+      "--text-secondary": "#272833",
+      "--text-suite-price": "#101820",
+      "--text-footer-mobile": "#fff",
+      "--text-greeting-text": "#6844a3",
+      "--text-footer-desktop": "#fff",
+      "--text-disclaimer-icon": "#201018",
+      "--text-special-date-price": "#201018",
+      "--text-extra-package-page-title": "#6844a3",
+      "--text-booking-card-title": "#191c1a",
+      "--text-booking-card-subtitle": "#191c1a",
+      "--warning-dark": "#e65100",
+      "--warning-main": "#e3aa05",
+      "--warning-light": "#ff9800",
+      "--warning-contrast-text": "#fff",
+      "--font-body": "Roboto,sans-serif",
+      "--font-secondary": "\"Roboto\"",
+      "--font-suite-tag": "Roboto",
+      "--border-radius": "24px",
+      "--button-radius": "24px",
+      "--card-radius": "8px",
+      "--text-area-radius": "4px",
+      "--calendar-day-radius": "4px",
+      "--font-sans": "Roboto,sans-serif",
+      "--font-serif": "\"Roboto\""
+    }
+  },
+  "fonts": {
+    "family": "Roboto (self-hosted woff2 on unique-motel-assets.s3.amazonaws.com/fonts/roboto/)",
+    "body": "Roboto, sans-serif 16px/24px 400",
+    "headings": "Roboto; H1 36px italic 400 (font-serif token = \"Roboto\"), H3 30px 700",
+    "buttons": "Roboto 14px 500 uppercase, letter-spacing 0.7px (tracking-wider)",
+    "weights_available": [
+      100,
+      300,
+      400,
+      500,
+      700,
+      900
+    ],
+    "italics": [
+      100,
+      300,
+      400,
+      500,
+      700
+    ],
+    "font_face_rules": [
+      "@font-face { font-family: Roboto; font-style: normal; font-weight: 900; font-display: fallback; src: url(\"https://unique-motel-assets.s3.amazonaws.com/fonts/roboto/roboto-black.woff2\") format(\"woff2\"); }",
+      "@font-face { font-family: Roboto; font-style: normal; font-weight: 700; font-display: fallback; src: url(\"https://unique-motel-assets.s3.amazonaws.com/fonts/roboto/roboto-bold.woff2\") format(\"woff2\"); }",
+      "@font-face { font-family: Roboto; font-style: italic; font-weight: 700; font-display: fallback; src: url(\"https://unique-motel-assets.s3.amazonaws.com/fonts/roboto/roboto-bold-italic.woff2\") format(\"woff2\"); }",
+      "@font-face { font-family: Roboto; font-style: normal; font-weight: 500; font-display: fallback; src: url(\"https://unique-motel-assets.s3.amazonaws.com/fonts/roboto/roboto-medium.woff2\") format(\"woff2\"); }",
+      "@font-face { font-family: Roboto; font-style: italic; font-weight: 500; font-display: fallback; src: url(\"https://unique-motel-assets.s3.amazonaws.com/fonts/roboto/roboto-medium-italic.woff2\") format(\"woff2\"); }",
+      "@font-face { font-family: Roboto; font-style: normal; font-weight: 400; font-display: fallback; src: url(\"https://unique-motel-assets.s3.amazonaws.com/fonts/roboto/roboto-regular.woff2\") format(\"woff2\"); }",
+      "@font-face { font-family: Roboto; font-style: italic; font-weight: 400; font-display: fallback; src: url(\"https://unique-motel-assets.s3.amazonaws.com/fonts/roboto/roboto-regular-italic.woff2\") format(\"woff2\"); }",
+      "@font-face { font-family: Roboto; font-style: normal; font-weight: 300; font-display: fallback; src: url(\"https://unique-motel-assets.s3.amazonaws.com/fonts/roboto/roboto-light.woff2\") format(\"woff2\"); }",
+      "@font-face { font-family: Roboto; font-style: italic; font-weight: 300; font-display: fallback; src: url(\"https://unique-motel-assets.s3.amazonaws.com/fonts/roboto/roboto-light-italic.woff2\") format(\"woff2\"); }",
+      "@font-face { font-family: Roboto; font-style: normal; font-weight: 100; font-display: fallback; src: url(\"https://unique-motel-assets.s3.amazonaws.com/fonts/roboto/roboto-thin.woff2\") format(\"woff2\"); }",
+      "@font-face { font-family: Roboto; font-style: italic; font-weight: 100; font-display: fallback; src: url(\"https://unique-motel-assets.s3.amazonaws.com/fonts/roboto/roboto-thin-italic.woff2\") format(\"woff2\"); }"
+    ],
+    "google_fonts": "none for the site itself (fonts.googleapis.com only loaded by the embedded Google Map)"
+  },
+  "buttons": {
+    "primary": {
+      "example": "RESERVE (suite page booking panel)",
+      "bg": "#6844A3",
+      "text": "#FFFFFF",
+      "hover_bg": "#A331A0 (from --background-button-hover)",
+      "border_radius": "24px (pill; --button-radius/--border-radius)",
+      "height": "40px",
+      "padding": "0 24px",
+      "font": "Roboto 14px 500",
+      "text_transform": "uppercase",
+      "letter_spacing": "0.7px",
+      "border": "1px transparent",
+      "shadow": "none",
+      "disabled_state": "opacity 0.5 (screenshot was taken while disabled)",
+      "screenshot": "C:/Users/danil/AppData/Local/Temp/claude/ab2a811a15c1ddd0/7d186656-a2dd-4737-b427-fc2ea61da0cc/scratchpad/unique-brand/shots/button-reserve-primary.png"
+    },
+    "secondary": {
+      "example": "WAIT (suite cards)",
+      "bg": "#4B1B6A",
+      "text": "#FFFFFF",
+      "hover_bg": "#852FBC",
+      "radius": "24px",
+      "height": "40px",
+      "padding": "0 24px",
+      "font": "14px 500 uppercase"
+    },
+    "dark": {
+      "example": "ACCEPT (cookie banner)",
+      "bg": "#101820",
+      "text": "#FFFFFF",
+      "height": "36px",
+      "padding": "8px 16px",
+      "radius": "24px",
+      "font": "14px 500 uppercase"
+    },
+    "period_selector": {
+      "example": "\"Fractional Rate — $45\"",
+      "bg": "rgba(255,255,255,0.10) on #101820",
+      "border": "1px rgba(255,255,255,0.20)",
+      "radius": "24px",
+      "padding": "12px 16px",
+      "font": "14px 600"
+    },
+    "booking_cards": {
+      "radius": "16px",
+      "bg": "#FFFFFF",
+      "padding": "20px 16px",
+      "title": "30px 400 #191C1A",
+      "arrow_circle": "#B4A2D1 bg, white arrow, hover #8C71B9"
+    },
+    "other_radii": {
+      "card": "8px",
+      "textarea": "4px",
+      "calendar_day": "4px"
+    },
+    "css_rules": [
+      ".btn { border-radius: var(--border-radius); }",
+      ".btn-secondary { color: var(--neutral-white); background: var(--color-background-button); }",
+      ".btn-secondary-2 { color: var(--neutral-white); background: var(--color-background-button-secondary); }"
+    ]
+  },
+  "texts": {
+    "brand_name": "UNIQUE Motel (also \"UNIQUE Motels\"); footer ADA text mentions \"UNIQUE Motels, Unique Motel and Yes Motel\"",
+    "unit": "Unique Hialeah",
+    "address": "555 E Okeechobee Rd, Hialeah, FL 33010",
+    "phone": "+1 (305) 887-8756 (tel:+13058878756) - labelled \"Only calls\"",
+    "whatsapp": "none shown",
+    "email": "info@unique.com (only in privacy policy text; note domain unique.com, not uniquemotel.com)",
+    "hours": "not stated explicitly (24h motel implied). Period rules: Fractional Rate = 3h from confirmation, 30 min tolerance; Dayuse 13h-19h; Overnight 20h-12h; Daily Rental 15h-00h. \"Overnight Promo: Promotional price from Sunday to Thursday from 11 PM to 12 PM. And during the early hours of Friday and Saturday after 2 AM. - Fees included.\"",
+    "social": {
+      "instagram": "https://www.instagram.com/uniquemotel/"
+    },
+    "hero": {
+      "headline_en": "Enjoy, Have Fun, Relax. Play on UNIQUE!",
+      "sub_en": "HOW ABOUT BOOKING YOUR EXPERIENCE?",
+      "card1_en": "Let’s Go to UNIQUE Now! / Book a suite to go right away",
+      "card2_en": "Schedule to go to UNIQUE / Reserve for later or another day",
+      "headline_pt": "Aproveite, Divirta-se, Relaxe. Play on UNIQUE!",
+      "sub_pt": "QUE TAL RESERVAR SUA EXPERIÊNCIA?",
+      "card1_pt": "Partiu UNIQUE Agora / Reserve uma suíte para ir imediatamente",
+      "card2_pt": "Agendar para ir no UNIQUE / Reserve para ir hoje mais tarde ou outro dia",
+      "headline_es": "Disfruta, Diviértete, Relájate. Play on UNIQUE!",
+      "sub_es": "¿QUÉ TAL RESERVAR TU EXPERIENCIA?"
+    },
+    "footer": {
+      "copyright": "© 2026 UNIQUE - All rights reserved.",
+      "links": [
+        "Privacy policy /en-US/privacy-policy",
+        "Terms of use /en-US/terms",
+        "Our suites /en-US/reservation/schedule"
+      ],
+      "ada": "UNIQUE Motels, Unique Motel and Yes Motel are compliant with the Department of Justice 2010 ADA Standards for Accessible Design. We welcome guests of all abilities. Our property descriptions aim to allow any visitor to make an informed decision on whether the hotel is an appropriate choice for their needs.",
+      "human_trafficking": "UNIQUE Motels is staunchly committed to the fight against human trafficking, understanding the critical role the hospitality industry plays in this battle, UNIQUE Motels has implemented training and educational campaigns, crafted to ensure that both managers and staff across all UNIQUE Motels locations are thoroughly equipped. The training focuses on identifying and understanding the signs of human trafficking, ensuring that employees are not only vigilant but also knowledgeable about the appropriate actions to take in potential situations. This commitment underscores UNIQUE Motels’ dedication to safeguarding the welfare of individuals and communities, reinforcing its standing as a responsible and ethical leader in the hospitality sector.",
+      "cookie": "We use essential cookies and similar technologies in accordance with our Privacy Notice and, by continuing to browse, you agree to these conditions [ACCEPT]"
+    },
+    "map": "Google Maps embed of \"Unique Motel\" (25.8149, -80.2745), Google rating shown 3.9 (578 reviews)"
+  },
+  "suites": [
+    {
+      "name": "Suite Soft",
+      "slug": "soft",
+      "unit": "Unique Hialeah",
+      "address": "555 E Okeechobee Rd, Hialeah, FL 33010",
+      "unit_category_id": "d8dc143c-c71e-4741-8c06-1f55a486a5d7",
+      "urls": {
+        "go": "https://uniquemotel.com/en-US/unique-hialeah/soft/go",
+        "schedule": "https://uniquemotel.com/en-US/unique-hialeah/soft/schedule?date=YYYY-MM-DD"
+      },
+      "page_title": "Soft - Unique Hialeah | UNIQUE Motel",
+      "description_en": "Looking for a stylish and cozy spot? The Soft Suite is perfect for you! With a TV, minibar, refreshing shower, and a disco ball to set the vibe, it's the ideal place to relax and enjoy unforgettable moments.",
+      "amenities_text": [
+        "Radio",
+        "Mini Bar",
+        "Cristal Shower",
+        "Modern Decoration"
+      ],
+      "amenities_icons": [
+        "TV",
+        "Disco Ball"
+      ],
+      "photos_downloaded": 3,
+      "photos_broken_on_site": 3,
+      "prices_public": true,
+      "prices_observed": {
+        "go_now_2026_12_17_night": [
+          {
+            "name": "Fractional Rate",
+            "price_usd": 45,
+            "checkin_checkout": null,
+            "isSpecialDate": false,
+            "unavailable": false
+          }
+        ],
+        "schedule_2026_12_18_friday": [
+          {
+            "name": "Daily Rental",
+            "price_usd": 218,
+            "checkin_checkout": "(CHECK-IN 15H e CHECK-OUT 00H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          },
+          {
+            "name": "Dayuse",
+            "price_usd": 64,
+            "checkin_checkout": "(CHECK-IN 13H e CHECK-OUT 19H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          },
+          {
+            "name": "Overnight",
+            "price_usd": 150,
+            "checkin_checkout": "(CHECK-IN 20H e CHECK-OUT 12H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          }
+        ],
+        "list_starting_at_usd": {
+          "schedule list (2026-12-17, Thu)": 59,
+          "go list (now, Fractional Rate)": 45
+        }
+      }
+    },
+    {
+      "name": "Suite Unique",
+      "slug": "unique",
+      "unit": "Unique Hialeah",
+      "address": "555 E Okeechobee Rd, Hialeah, FL 33010",
+      "unit_category_id": "c7bd4723-fc57-421d-8237-fbd7f0f2f634",
+      "urls": {
+        "go": "https://uniquemotel.com/en-US/unique-hialeah/unique/go",
+        "schedule": "https://uniquemotel.com/en-US/unique-hialeah/unique/schedule?date=YYYY-MM-DD"
+      },
+      "page_title": "Unique - Unique Hialeah | UNIQUE Motel",
+      "description_en": "Unique moments deserve a unique place. The Unique Suite has it all: a love seat, pole dance area, amazing shower, and even a disco ball to keep the vibe going! Come turn your night into something extraordinary.",
+      "amenities_text": [
+        "Radio",
+        "Love Seat",
+        "Mini Bar",
+        "Cristal Shower",
+        "Modern Decoration"
+      ],
+      "amenities_icons": [
+        "TV",
+        "Pole Dance",
+        "Disco Ball"
+      ],
+      "photos_downloaded": 1,
+      "photos_broken_on_site": 0,
+      "prices_public": true,
+      "prices_observed": {
+        "go_now_2026_12_17_night": [
+          {
+            "name": "Fractional Rate",
+            "price_usd": 49,
+            "checkin_checkout": null,
+            "isSpecialDate": false,
+            "unavailable": false
+          }
+        ],
+        "schedule_2026_12_18_friday": [
+          {
+            "name": "Daily Rental",
+            "price_usd": 225,
+            "checkin_checkout": "(CHECK-IN 15H e CHECK-OUT 00H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          },
+          {
+            "name": "Dayuse",
+            "price_usd": 72,
+            "checkin_checkout": "(CHECK-IN 13H e CHECK-OUT 19H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          },
+          {
+            "name": "Overnight",
+            "price_usd": 155,
+            "checkin_checkout": "(CHECK-IN 20H e CHECK-OUT 12H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          }
+        ],
+        "list_starting_at_usd": {
+          "schedule list (2026-12-17, Thu)": 64,
+          "go list (now, Fractional Rate)": 49
+        }
+      }
+    },
+    {
+      "name": "Suite Unique Plus",
+      "slug": "unique-plus",
+      "unit": "Unique Hialeah",
+      "address": "555 E Okeechobee Rd, Hialeah, FL 33010",
+      "unit_category_id": "0ad0cb5b-fb0f-41fa-a445-aeee706299f9",
+      "urls": {
+        "go": "https://uniquemotel.com/en-US/unique-hialeah/unique-plus/go",
+        "schedule": "https://uniquemotel.com/en-US/unique-hialeah/unique-plus/schedule?date=YYYY-MM-DD"
+      },
+      "page_title": "Unique Plus - Unique Hialeah | UNIQUE Motel",
+      "description_en": "More comfort, more style, more fun! The Unique Plus Suite comes with a love seat, double shower, pole dance area, and an awesome vibe with a disco ball and modern decor. It's the upgrade you deserve!",
+      "amenities_text": [
+        "Radio",
+        "Love Seat",
+        "Mini Bar",
+        "Modern Decoration"
+      ],
+      "amenities_icons": [
+        "Pole Dance",
+        "TV",
+        "Disco Ball",
+        "Double Shower"
+      ],
+      "photos_downloaded": 4,
+      "photos_broken_on_site": 2,
+      "prices_public": true,
+      "prices_observed": {
+        "go_now_2026_12_17_night": [
+          {
+            "name": "Fractional Rate",
+            "price_usd": 55,
+            "checkin_checkout": null,
+            "isSpecialDate": false,
+            "unavailable": false
+          }
+        ],
+        "schedule_2026_12_18_friday": [
+          {
+            "name": "Daily Rental",
+            "price_usd": 238,
+            "checkin_checkout": "(CHECK-IN 15H e CHECK-OUT 00H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          },
+          {
+            "name": "Dayuse",
+            "price_usd": 77,
+            "checkin_checkout": "(CHECK-IN 13H e CHECK-OUT 19H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          },
+          {
+            "name": "Overnight",
+            "price_usd": 161,
+            "checkin_checkout": "(CHECK-IN 20H e CHECK-OUT 12H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          }
+        ],
+        "list_starting_at_usd": {
+          "schedule list (2026-12-17, Thu)": 72,
+          "go list (now, Fractional Rate)": 55
+        }
+      }
+    },
+    {
+      "name": "Suite Jacuzzi VIP",
+      "slug": "jacuzzi-vip",
+      "unit": "Unique Hialeah",
+      "address": "555 E Okeechobee Rd, Hialeah, FL 33010",
+      "unit_category_id": "5074deb1-5c59-4c01-aa23-bac4c9485b34",
+      "urls": {
+        "go": "https://uniquemotel.com/en-US/unique-hialeah/jacuzzi-vip/go",
+        "schedule": "https://uniquemotel.com/en-US/unique-hialeah/jacuzzi-vip/schedule?date=YYYY-MM-DD"
+      },
+      "page_title": "Jacuzzi Vip - Unique Hialeah | UNIQUE Motel",
+      "description_en": "Sophistication and exclusivity await in the VIP Jacuzzi Suite! Unwind in the jacuzzi, enjoy the double shower, and soak up the vibe with a pole dance area and private garage. Here, luxury meets pleasure!",
+      "amenities_text": [
+        "TV",
+        "Radio",
+        "Love Seat",
+        "Mini Bar",
+        "Private Garage",
+        "Modern Decoration"
+      ],
+      "amenities_icons": [
+        "Jacuzzi",
+        "Pole Dance",
+        "Disco Ball",
+        "Double Shower"
+      ],
+      "photos_downloaded": 3,
+      "photos_broken_on_site": 0,
+      "prices_public": true,
+      "prices_observed": {
+        "go_now_2026_12_17_night": [
+          {
+            "name": "Fractional Rate",
+            "price_usd": 79,
+            "checkin_checkout": null,
+            "isSpecialDate": false,
+            "unavailable": false
+          }
+        ],
+        "schedule_2026_12_18_friday": [
+          {
+            "name": "Daily Rental",
+            "price_usd": 285,
+            "checkin_checkout": "(CHECK-IN 15H e CHECK-OUT 00H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          },
+          {
+            "name": "Dayuse",
+            "price_usd": 111,
+            "checkin_checkout": "(CHECK-IN 13H e CHECK-OUT 19H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          },
+          {
+            "name": "Overnight",
+            "price_usd": 194,
+            "checkin_checkout": "(CHECK-IN 20H e CHECK-OUT 12H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          }
+        ],
+        "list_starting_at_usd": {
+          "schedule list (2026-12-17, Thu)": 103,
+          "go list (now, Fractional Rate)": 79
+        }
+      }
+    },
+    {
+      "name": "Suite 305",
+      "slug": "305",
+      "unit": "Unique Hialeah",
+      "address": "555 E Okeechobee Rd, Hialeah, FL 33010",
+      "unit_category_id": "249dd15a-bf17-43b5-8eeb-db4e2a3df139",
+      "urls": {
+        "go": "https://uniquemotel.com/en-US/unique-hialeah/305/go",
+        "schedule": "https://uniquemotel.com/en-US/unique-hialeah/305/schedule?date=YYYY-MM-DD"
+      },
+      "page_title": "305 - Unique Hialeah | UNIQUE Motel",
+      "description_en": "Suite 305 is for those who want the very best! Jacuzzi, double shower, pole dance area, and an incredible vibe with a disco ball and modern decor. Just show up and indulge in everything you deserve.",
+      "amenities_text": [
+        "TV",
+        "Radio",
+        "Love Seat",
+        "Mini Bar",
+        "Modern Decoration"
+      ],
+      "amenities_icons": [
+        "Jacuzzi",
+        "Pole Dance",
+        "Disco Ball",
+        "Double Shower"
+      ],
+      "photos_downloaded": 3,
+      "photos_broken_on_site": 4,
+      "prices_public": true,
+      "prices_observed": {
+        "go_now_2026_12_17_night": [
+          {
+            "name": "Fractional Rate",
+            "price_usd": 105,
+            "checkin_checkout": null,
+            "isSpecialDate": false,
+            "unavailable": false
+          }
+        ],
+        "schedule_2026_12_18_friday": [
+          {
+            "name": "Daily Rental",
+            "price_usd": 398,
+            "checkin_checkout": "(CHECK-IN 15H e CHECK-OUT 00H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          },
+          {
+            "name": "Dayuse",
+            "price_usd": 150,
+            "checkin_checkout": "(CHECK-IN 13H e CHECK-OUT 19H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          },
+          {
+            "name": "Overnight",
+            "price_usd": 259,
+            "checkin_checkout": "(CHECK-IN 20H e CHECK-OUT 12H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          }
+        ],
+        "list_starting_at_usd": {
+          "schedule list (2026-12-17, Thu)": 137,
+          "go list (now, Fractional Rate)": 105
+        }
+      }
+    },
+    {
+      "name": "Suite Pool",
+      "slug": "pool",
+      "unit": "Unique Hialeah",
+      "address": "555 E Okeechobee Rd, Hialeah, FL 33010",
+      "unit_category_id": "019c693b-ccac-42a9-8da4-6a202b843b7e",
+      "urls": {
+        "go": "https://uniquemotel.com/en-US/unique-hialeah/pool/go",
+        "schedule": "https://uniquemotel.com/en-US/unique-hialeah/pool/schedule?date=YYYY-MM-DD"
+      },
+      "page_title": "Pool - Unique Hialeah | UNIQUE Motel",
+      "description_en": "Ready to dive into something unforgettable? The Pool Suite is your go-to spot! Private pool, pole dance area, double shower, and even an exclusive garage. It's fun, comfort, and style all in one place. Come live it!",
+      "amenities_text": [
+        "TV",
+        "Radio",
+        "Love Seat",
+        "Mini Bar",
+        "Disco Ball",
+        "Modern Decoration"
+      ],
+      "amenities_icons": [
+        "Swimming Pool",
+        "Jacuzzi",
+        "Pole Dance",
+        "Double Shower",
+        "Private Garage"
+      ],
+      "photos_downloaded": 3,
+      "photos_broken_on_site": 1,
+      "prices_public": true,
+      "prices_observed": {
+        "go_now_2026_12_17_night": [
+          {
+            "name": "Fractional Rate",
+            "price_usd": 185,
+            "checkin_checkout": null,
+            "isSpecialDate": false,
+            "unavailable": false
+          }
+        ],
+        "schedule_2026_12_18_friday": [
+          {
+            "name": "Daily Rental",
+            "price_usd": 598,
+            "checkin_checkout": "(CHECK-IN 15H e CHECK-OUT 00H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          },
+          {
+            "name": "Dayuse",
+            "price_usd": 259,
+            "checkin_checkout": "(CHECK-IN 13H e CHECK-OUT 19H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          },
+          {
+            "name": "Overnight",
+            "price_usd": 389,
+            "checkin_checkout": "(CHECK-IN 20H e CHECK-OUT 12H)",
+            "isSpecialDate": false,
+            "unavailable": false
+          }
+        ],
+        "list_starting_at_usd": {
+          "schedule list (2026-12-17, Thu)": 241,
+          "go list (now, Fractional Rate)": 185
+        }
+      }
+    }
+  ],
+  "tracking": {
+    "gtm": "GTM-TL58GBT8",
+    "ga4": "G-3V9SS6HYP1",
+    "google_ads": "AW-16810473988",
+    "meta_pixel": "1589223919447485 (connect.facebook.net/signals/config/1589223919447485) + Meta CAPI param builder (cdn.jsdelivr.net meta-capi-param-builder-clientjs)",
+    "others": [
+      "LaunchDarkly feature flags (client id 6a7c6f4fe686090bb398becd, context brand=unique)",
+      "Google Maps JS API (key embedded in page)",
+      "OpenTelemetry traces POST to uniquemotel.com/api/otel/traces",
+      "DoubleClick / Google remarketing"
+    ]
+  },
+  "booking": {
+    "platform": "Next.js App Router site (RSC), multi-tenant Softo booking platform; assets on S3 bucket unique-motel-assets; backend REST API at api.uniquemotel.com",
+    "flow": [
+      "Home has two entry cards: \"Go\" (/en-US/reservation/go = book now, starts immediately) and \"Schedule\" (/en-US/reservation/schedule?date=YYYY-MM-DD = pick a later date).",
+      "List page shows all 6 suites of unit Unique Hialeah with \"STARTING AT $X\" and a WAIT button (= no immediate availability state) - carousel of suite cards.",
+      "Suite page: /{locale}/{unit-slug}/{suite-slug}/go?period=<periodId> or /schedule?date=YYYY-MM-DD&period=<periodId>. Shows gallery, description, amenities, calendar (schedule only), period selector (Fractional Rate / Dayuse / Overnight / Daily Rental with check-in/out), TOTAL and a RESERVE button.",
+      "RESERVE was not clicked; per the brief the next steps are the platform cart/checkout routes (e.g. /cart/summary) which require guest data/login/payment."
+    ],
+    "api_endpoints_seen_GET": [
+      "api.uniquemotel.com/special-dates",
+      "api.uniquemotel.com/reservation-periods?reservationTypeId=&unitCategoryId=&selectedDate=",
+      "api.uniquemotel.com/reservation/schedule/{unitCategoryId}?selectedYear=&selectedMonth=",
+      "api.uniquemotel.com/unit-extra-packages?unitId=&reservationDate=[&reservationPeriodId=]"
+    ],
+    "ids": {
+      "unit_id_unique_hialeah": "2c7ae2e6-da85-48e8-9336-7d5983c262fa",
+      "reservation_type_go": "34e6b4c8-364c-4f2f-a63f-683c0cc1535f",
+      "reservation_type_schedule_param_seen": "f8e14555-593c-422a-82db-0e9ad3a1efe8"
+    },
+    "observations": [
+      "schedule calendar API returned soldOut=true for Dec 19-31 2026 for every suite",
+      "extra packages list empty",
+      "special dates catalogue: Wedding anniversary, Dating anniversary, Anniversary of husband/wife, Couple's special date, Wedding proposal, Others"
+    ]
+  },
+  "screenshots": [
+    {
+      "width": 432,
+      "height": 143,
+      "bytes": 12556
+    },
+    {
+      "width": 384,
+      "height": 40,
+      "bytes": 1853
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "bytes": 748217
+    },
+    {
+      "width": 1170,
+      "height": 2532,
+      "bytes": 1407471
+    },
+    {
+      "width": 88,
+      "height": 32,
+      "bytes": 2149
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "bytes": 736115
+    },
+    {
+      "width": 1170,
+      "height": 2532,
+      "bytes": 519029
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "bytes": 723745
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "bytes": 456534
+    },
+    {
+      "width": 1170,
+      "height": 2532,
+      "bytes": 786656
+    }
+  ],
+  "files": [
+    {
+      "role": "logo header (inline svg)",
+      "original_url": "(inline <svg> in page DOM)",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": 80,
+      "height": 28,
+      "bytes": 8150
+    },
+    {
+      "role": "logo footer (inline svg)",
+      "original_url": "(inline <svg> in page DOM)",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": 80,
+      "height": 28,
+      "bytes": 8150
+    },
+    {
+      "role": "favicon",
+      "original_url": "https://unique-motel-assets.s3.us-east-1.amazonaws.com/brand-assets/favicon/favicon-16x16.png?v=02032023",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": 16,
+      "height": 16,
+      "bytes": 583,
+      "content_type": "image/png"
+    },
+    {
+      "role": "favicon",
+      "original_url": "https://unique-motel-assets.s3.us-east-1.amazonaws.com/brand-assets/favicon/favicon-32x32.png?v=02032023",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": 32,
+      "height": 32,
+      "bytes": 1383,
+      "content_type": "image/png"
+    },
+    {
+      "role": "favicon",
+      "original_url": "https://unique-motel-assets.s3.us-east-1.amazonaws.com/brand-assets/favicon/favicon-48x48.png?v=02032023",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "declared in <link> tags but S3 returns 404"
+    },
+    {
+      "role": "favicon",
+      "original_url": "https://unique-motel-assets.s3.us-east-1.amazonaws.com/brand-assets/favicon/favicon-96x96.png?v=02032023",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "declared in <link> tags but S3 returns 404"
+    },
+    {
+      "role": "favicon",
+      "original_url": "https://unique-motel-assets.s3.us-east-1.amazonaws.com/brand-assets/favicon/favicon-192x192.png?v=02032023",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "declared in <link> tags but S3 returns 404"
+    },
+    {
+      "role": "apple-touch-icon",
+      "original_url": "https://unique-motel-assets.s3.us-east-1.amazonaws.com/brand-assets/favicon/favicon-57x57.png?v=02032023",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "declared in <link> tags but S3 returns 404"
+    },
+    {
+      "role": "apple-touch-icon",
+      "original_url": "https://unique-motel-assets.s3.us-east-1.amazonaws.com/brand-assets/favicon/favicon-60x60.png?v=02032023",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "declared in <link> tags but S3 returns 404"
+    },
+    {
+      "role": "apple-touch-icon",
+      "original_url": "https://unique-motel-assets.s3.us-east-1.amazonaws.com/brand-assets/favicon/favicon-72x72.png?v=02032023",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "declared in <link> tags but S3 returns 404"
+    },
+    {
+      "role": "apple-touch-icon",
+      "original_url": "https://unique-motel-assets.s3.us-east-1.amazonaws.com/brand-assets/favicon/favicon-76x76.png?v=02032023",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "declared in <link> tags but S3 returns 404"
+    },
+    {
+      "role": "apple-touch-icon",
+      "original_url": "https://unique-motel-assets.s3.us-east-1.amazonaws.com/brand-assets/favicon/favicon-114x114.png?v=02032023",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "declared in <link> tags but S3 returns 404"
+    },
+    {
+      "role": "apple-touch-icon",
+      "original_url": "https://unique-motel-assets.s3.us-east-1.amazonaws.com/brand-assets/favicon/favicon-120x120.png?v=02032023",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "declared in <link> tags but S3 returns 404"
+    },
+    {
+      "role": "apple-touch-icon",
+      "original_url": "https://unique-motel-assets.s3.us-east-1.amazonaws.com/brand-assets/favicon/favicon-144x144.png?v=02032023",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "declared in <link> tags but S3 returns 404"
+    },
+    {
+      "role": "apple-touch-icon",
+      "original_url": "https://unique-motel-assets.s3.us-east-1.amazonaws.com/brand-assets/favicon/favicon-152x152.png?v=02032023",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "declared in <link> tags but S3 returns 404"
+    },
+    {
+      "role": "apple-touch-icon",
+      "original_url": "https://unique-motel-assets.s3.us-east-1.amazonaws.com/brand-assets/favicon/favicon-180x180.png?v=02032023",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "declared in <link> tags but S3 returns 404"
+    },
+    {
+      "role": "social icon (instagram)",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/brand-assets/270a47e7-2a62-4ce1-9603-9a1e98dd9ded?t=20241215222823",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": 21,
+      "height": 21,
+      "bytes": 2576,
+      "content_type": "image/png",
+      "note": "served by S3 with content-type image/png but the body is SVG markup; saved as .svg"
+    },
+    {
+      "role": "home booking card image: Let’s Go to UNIQUE Now!",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/brand-assets/reservation-types/4703946f-5798-4c3e-beee-e88731d04cee?t=20241215222823",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": 1024,
+      "height": 490,
+      "bytes": 907840,
+      "content_type": "image/png"
+    },
+    {
+      "role": "home booking card image: Schedule to go to UNIQUE",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/brand-assets/reservation-types/0207158d-ec10-4022-944e-fba48f13b459?t=20241215222823",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": 560,
+      "height": 288,
+      "bytes": 413479,
+      "content_type": "image/png"
+    },
+    {
+      "role": "footer badge",
+      "original_url": "https://uniquemotel.com/_next/image?url=%2Fassets%2Fimages%2Fada-image.png&w=640&q=90",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": 200,
+      "height": 120,
+      "bytes": 1743,
+      "content_type": "image/png"
+    },
+    {
+      "role": "footer badge",
+      "original_url": "https://uniquemotel.com/_next/image?url=%2Fassets%2Fimages%2Fhuman-trafficking.png&w=640&q=90",
+      "found_on": "https://uniquemotel.com/en-US",
+      "width": 200,
+      "height": 120,
+      "bytes": 3804,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: soft",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/d8dc143c-c71e-4741-8c06-1f55a486a5d7/976fd6c8-11d7-4698-8385-4adfd5425599",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/soft/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1016273,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: soft",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/d8dc143c-c71e-4741-8c06-1f55a486a5d7/08703d65-4b8c-410f-adfd-dc0015faa2f9",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/soft/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1030972,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: soft",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/d8dc143c-c71e-4741-8c06-1f55a486a5d7/9cd6a8ba-e6a0-44f7-9814-db9d36a5b5b5",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/soft/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 872017,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: soft",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/d8dc143c-c71e-4741-8c06-1f55a486a5d7/2b8402c8-01d5-4ce7-a62b-26794337ee34",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/soft/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "broken on the live site too (img naturalWidth 0, S3 returns 404)"
+    },
+    {
+      "role": "suite photo: soft",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/d8dc143c-c71e-4741-8c06-1f55a486a5d7/a49235fe-a647-48a7-9a98-d4d120c67665",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/soft/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "broken on the live site too (img naturalWidth 0, S3 returns 404)"
+    },
+    {
+      "role": "suite photo: soft",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/d8dc143c-c71e-4741-8c06-1f55a486a5d7/a4343fab-abf5-4c24-99be-e9ad205f4545",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/soft/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "broken on the live site too (img naturalWidth 0, S3 returns 404)"
+    },
+    {
+      "role": "suite photo: unique",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/c7bd4723-fc57-421d-8237-fbd7f0f2f634/fb630138-5041-457a-b18d-1707d5791fac",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/unique/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1035917,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: unique-plus",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/0ad0cb5b-fb0f-41fa-a445-aeee706299f9/97264286-ee1c-4189-b4b9-1ec936b830d9",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/unique-plus/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1233999,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: unique-plus",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/0ad0cb5b-fb0f-41fa-a445-aeee706299f9/ca44f807-78bc-4180-8d34-55e8a09cbef0",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/unique-plus/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1339548,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: unique-plus",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/0ad0cb5b-fb0f-41fa-a445-aeee706299f9/d8137faf-a830-4e61-9c4e-076c92b563ae",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/unique-plus/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1144091,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: unique-plus",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/0ad0cb5b-fb0f-41fa-a445-aeee706299f9/fc2ff431-5836-424f-acf5-f3f55fbea042",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/unique-plus/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 1360,
+      "height": 907,
+      "bytes": 1019754,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: unique-plus",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/0ad0cb5b-fb0f-41fa-a445-aeee706299f9/93813651-6574-4142-9c51-cd180dd1b829",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/unique-plus/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "broken on the live site too (img naturalWidth 0, S3 returns 404)"
+    },
+    {
+      "role": "suite photo: unique-plus",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/0ad0cb5b-fb0f-41fa-a445-aeee706299f9/57299aea-ba9a-4dee-b877-e8749cf37059",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/unique-plus/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "broken on the live site too (img naturalWidth 0, S3 returns 404)"
+    },
+    {
+      "role": "suite photo: jacuzzi-vip",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/5074deb1-5c59-4c01-aa23-bac4c9485b34/c6fc0c25-f789-47d4-8b4c-82fbc48f852f",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/jacuzzi-vip/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1084021,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: jacuzzi-vip",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/5074deb1-5c59-4c01-aa23-bac4c9485b34/ea2cd47f-b9ca-4792-ab17-27773d7bbe64",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/jacuzzi-vip/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1188094,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: jacuzzi-vip",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/5074deb1-5c59-4c01-aa23-bac4c9485b34/11bb991d-41f1-4b7f-857b-9601af562818",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/jacuzzi-vip/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 933609,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: 305",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/249dd15a-bf17-43b5-8eeb-db4e2a3df139/ca35ec46-5eed-46d7-b36c-5465c6a242cc",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/305/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 489136,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: 305",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/249dd15a-bf17-43b5-8eeb-db4e2a3df139/f833f6f7-e3be-41e1-af70-f6386e700a0b",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/305/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1278780,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: 305",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/249dd15a-bf17-43b5-8eeb-db4e2a3df139/b41b2d31-1d43-45f4-8283-cd9f1551c303",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/305/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 590080,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: 305",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/249dd15a-bf17-43b5-8eeb-db4e2a3df139/eeba9c48-91c4-4227-ace5-6f93b6a7cf33",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/305/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "broken on the live site too (img naturalWidth 0, S3 returns 404)"
+    },
+    {
+      "role": "suite photo: 305",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/249dd15a-bf17-43b5-8eeb-db4e2a3df139/9bae7827-8afc-4c09-b1b6-6f1f7bceed77",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/305/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "broken on the live site too (img naturalWidth 0, S3 returns 404)"
+    },
+    {
+      "role": "suite photo: 305",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/249dd15a-bf17-43b5-8eeb-db4e2a3df139/9aa5a9f7-bd34-4d02-b473-5ba4722847ff",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/305/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "broken on the live site too (img naturalWidth 0, S3 returns 404)"
+    },
+    {
+      "role": "suite photo: 305",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/249dd15a-bf17-43b5-8eeb-db4e2a3df139/6c22725c-0e9c-4fe1-ac2a-d35c94243e25",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/305/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "broken on the live site too (img naturalWidth 0, S3 returns 404)"
+    },
+    {
+      "role": "suite photo: pool",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/019c693b-ccac-42a9-8da4-6a202b843b7e/4685e4fd-73c1-45ea-8494-c8be5421dfde",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/pool/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1169124,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: pool",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/019c693b-ccac-42a9-8da4-6a202b843b7e/a2b65913-109c-4eab-9332-288262cad24d",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/pool/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 801917,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: pool",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/019c693b-ccac-42a9-8da4-6a202b843b7e/2a5b8522-0a9d-4134-8950-c05eaff69edf",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/pool/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1324458,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite photo: pool",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/019c693b-ccac-42a9-8da4-6a202b843b7e/b82a1984-e56a-486b-bfe3-eb38a361560f",
+      "found_on": "https://uniquemotel.com/en-US/unique-hialeah/pool/go?period=c64bc4b5-2389-439b-ab23-390e32409c49",
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "error": "HTTP 404",
+      "note": "broken on the live site too (img naturalWidth 0, S3 returns 404)"
+    },
+    {
+      "role": "suite list card banner: Suite Soft",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/d8dc143c-c71e-4741-8c06-1f55a486a5d7/97fff614-b203-4a0b-9d2c-90e7b0ff8ca1",
+      "found_on": "https://uniquemotel.com/en-US/reservation/schedule",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1044809,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite list card banner: Suite Unique",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/c7bd4723-fc57-421d-8237-fbd7f0f2f634/f799432f-50f8-4a41-a60d-c4ba05e3e780",
+      "found_on": "https://uniquemotel.com/en-US/reservation/schedule",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1141809,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite list card banner: Suite Unique Plus",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/0ad0cb5b-fb0f-41fa-a445-aeee706299f9/c5ee4722-77aa-418d-b17e-45fd2de56bdb",
+      "found_on": "https://uniquemotel.com/en-US/reservation/schedule",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1119487,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite list card banner: Suite Jacuzzi VIP",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/5074deb1-5c59-4c01-aa23-bac4c9485b34/49b8c020-c961-4c5e-bfb6-6aa3799cd1ca",
+      "found_on": "https://uniquemotel.com/en-US/reservation/schedule",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1223649,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite list card banner: Suite 305",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/249dd15a-bf17-43b5-8eeb-db4e2a3df139/74b6b72d-d1e8-482c-9b28-53bd0ed94fe5",
+      "found_on": "https://uniquemotel.com/en-US/reservation/schedule",
+      "width": 2000,
+      "height": 460,
+      "bytes": 920270,
+      "content_type": "image/png"
+    },
+    {
+      "role": "suite list card banner: Suite Pool",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/units/2c7ae2e6-da85-48e8-9336-7d5983c262fa/categories/019c693b-ccac-42a9-8da4-6a202b843b7e/05d6bcca-094a-4403-9c1a-27676ffcbd3f",
+      "found_on": "https://uniquemotel.com/en-US/reservation/schedule",
+      "width": 2000,
+      "height": 460,
+      "bytes": 1125320,
+      "content_type": "image/png"
+    },
+    {
+      "role": "amenity icon: TV",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/amenities/044dcdeb-7c70-48b5-b680-2a968293e4f7/0cedd2ca-195a-4f17-a112-5e1368b3ebbb",
+      "found_on": "suite pages",
+      "width": 51,
+      "height": 51,
+      "bytes": 665,
+      "content_type": "image/png"
+    },
+    {
+      "role": "amenity icon: Disco Ball",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/amenities/b399741c-b669-4fce-9a70-209f5f804199/25b7a0fc-5269-457a-9c19-2d28205c79e6",
+      "found_on": "suite pages",
+      "width": 200,
+      "height": 200,
+      "bytes": 8773,
+      "content_type": "image/png"
+    },
+    {
+      "role": "amenity icon: Pole Dance",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/amenities/84fd1d90-521b-4178-80b2-78c67834e1a2/dfae045c-1d6c-4dd2-aa5d-b34e05ae4252",
+      "found_on": "suite pages",
+      "width": 200,
+      "height": 200,
+      "bytes": 2126,
+      "content_type": "image/png"
+    },
+    {
+      "role": "amenity icon: Double Shower",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/amenities/1fed0013-8b6f-4673-be6c-1e485921b6a0/f7ad39bd-ff84-4ee9-96d9-1916a5b993f6",
+      "found_on": "suite pages",
+      "width": 200,
+      "height": 200,
+      "bytes": 5302,
+      "content_type": "image/png"
+    },
+    {
+      "role": "amenity icon: Jacuzzi",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/amenities/62ff1cca-ad3f-4615-a896-70d22e805f8a/6935517d-68d2-4ebb-a936-abaa86c76b6a",
+      "found_on": "suite pages",
+      "width": 512,
+      "height": 512,
+      "bytes": 7780,
+      "content_type": "image/png"
+    },
+    {
+      "role": "amenity icon: Swimming Pool",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/amenities/a49d1d8b-edcf-4c20-832c-37b71ea05e7c/76081949-45c8-466a-be9a-c60a506488cb",
+      "found_on": "suite pages",
+      "width": 256,
+      "height": 256,
+      "bytes": 6911,
+      "content_type": "image/png"
+    },
+    {
+      "role": "amenity icon: Private Garage",
+      "original_url": "https://unique-motel-assets.s3.amazonaws.com/amenities/877046f9-a3e4-4bcb-a1db-bc3b441bcc70/f7ad39bd-ff84-4ee9-96d9-1916a5b993f6",
+      "found_on": "suite pages",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 9029,
+      "content_type": "image/png"
+    }
+  ],
+  "missing_or_low_res": [
+    "No SVG/PNG logo file is hosted: logo exists only as inline SVG (white only). Saved as SVG (vector, scales fine). No colored/dark version.",
+    "Favicons: only 16x16 and 32x32 exist; 48/96/192 and all apple-touch-icon sizes return 404. No og:image, no manifest.",
+    "Suite photos are wide banner crops 2000x460 (one 1360x907 in Unique Plus). No taller/original-resolution versions exposed; S3 objects are served as-is (no resizing params).",
+    "Suite Unique has only 1 photo. 10 gallery images are broken on the live site (S3 404): Soft 3, Unique Plus 2, 305 4, Pool 1.",
+    "Hero has no full-width image: two booking-card illustrations (1024x490 and 560x288, AI-style art).",
+    "No WhatsApp, no opening hours text, email only in privacy policy (info@unique.com).",
+    "Site has robots noindex/nofollow."
+  ]
+}

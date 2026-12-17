@@ -155,6 +155,8 @@ export const es: Translation = {
     fractionalRate: 'Tarifa Fraccionada',
     dailyRate: 'Tarifa Diaria (15h a 11h)',
     overnightWeekday: 'Nocturno (23h a 11h)',
+    dailyRateHours: 'Tarifa Diaria ({hours})',
+    overnightHours: 'Nocturno ({hours})',
     overnightWeekend: 'Nocturno (02h a 11h)',
     readyToBook: '¿Listo para Reservar?',
     reserveNow: 'Reserva tu suite ahora',

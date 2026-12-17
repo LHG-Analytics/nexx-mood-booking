@@ -24,6 +24,11 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
   const headersList = await headers();
   const config = getMotelConfigFromHostname(headersList.get('host') || 'localhost');
 
+  // A motel still being tested keeps every crawler out
+  if (config.seo.noindex) {
+    return { rules: [{ userAgent: '*', disallow: '/' }] };
+  }
+
   return {
     rules: [
       ...NAMED_CRAWLERS.map((userAgent) => ({ userAgent, allow: '/' })),

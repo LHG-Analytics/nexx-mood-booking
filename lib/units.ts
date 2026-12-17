@@ -75,8 +75,10 @@ export function nearestUnitId(units: MotelUnit[], point: { lat: number; lng: num
   return best?.id;
 }
 
-/** "8 AM–11 AM" in English, "8h–11h" in Portuguese and Spanish, like the rest of the copy */
+/** "8 AM–11 AM" (midnight/noon spelled out) in English, "8h–11h" in Portuguese and Spanish, like the rest of the copy */
 export function formatHourRange([start, end]: [number, number], language: 'en' | 'pt' | 'es'): string {
-  const hour = (h: number) => (language === 'en' ? `${h % 12 || 12} ${h < 12 ? 'AM' : 'PM'}` : `${h}h`);
+  // "12 AM/12 PM" is easy to misread, so English says midnight and noon
+  const en = (h: number) => (h === 0 ? 'midnight' : h === 12 ? 'noon' : `${h % 12} ${h < 12 ? 'AM' : 'PM'}`);
+  const hour = (h: number) => (language === 'en' ? en(h) : `${h === 0 ? '00' : h}h`);
   return `${hour(start)}–${hour(end)}`;
 }
