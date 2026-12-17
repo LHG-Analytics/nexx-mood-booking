@@ -194,6 +194,15 @@ export interface MotelConfig {
    * {baseUrl}/{locale}/{unitSlug}/{suiteId}/go?period={fractionalPeriodId}
    * (book now) and .../schedule (choose date and period).
    */
+  /**
+   * Check-in/check-out hours (24h clock, [start, end]) for motels whose daily
+   * and overnight stays differ from the network's default labels. Overnight
+   * applies to weekdays and weekends.
+   */
+  stayHours?: {
+    daily?: [number, number];
+    overnight?: [number, number];
+  };
   booking?: {
     baseUrl: string;
     unitSlug: string;

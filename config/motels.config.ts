@@ -1258,6 +1258,12 @@ export const motelsConfig: MotelsConfigMap = {
 
     importantInfoExtras: ['flexibleRates'],
 
+    // As on uniquemotel.com: daily 3PM to midnight, overnight 8PM to noon
+    stayHours: {
+      daily: [15, 0],
+      overnight: [20, 12],
+    },
+
     // Reservations stay on Softo's engine. The fractional period id is the
     // same for every suite (seen in the site's own links on 2026-12-17); other
     // periods are chosen on the engine's calendar. When uniquemotel.com moves

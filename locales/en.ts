@@ -155,6 +155,8 @@ export const en = {
     fractionalRate: 'Fractional Rate',
     dailyRate: 'Daily Rate (3PM to 11AM)',
     overnightWeekday: 'Overnight (11PM to 11AM)',
+    dailyRateHours: 'Daily Rate ({hours})',
+    overnightHours: 'Overnight ({hours})',
     overnightWeekend: 'Overnight (2AM to 11AM)',
     readyToBook: 'Ready to Book?',
     reserveNow: 'Reserve your suite now',

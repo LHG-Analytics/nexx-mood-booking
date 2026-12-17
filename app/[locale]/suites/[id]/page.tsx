@@ -33,6 +33,8 @@ interface Suite {
   unitId?: string;
   unitName?: string; // e.g. "Nexx Motel Homestead", for motels with several units
   phone: string;
+  dailyLabel: string;
+  overnightWeekdayLabel: string;
   overnightWeekendLabel: string; // Weekend overnight starts at 11PM or 2AM depending on the unit
   fractionalBookingWindows?: string; // Already formatted, e.g. "8 AM–11 AM, 4 PM–7 PM and 11 PM–2 AM"
 }
@@ -90,8 +92,16 @@ export default async function SuitePage({
     phone: unitContact.phone,
     unitId: unit?.id,
     unitName: unit ? unitContact.name : undefined,
-    overnightWeekendLabel:
-      unit?.weekendOvernightStart === 'evening' ? t.suiteDetails.overnightWeekday : t.suiteDetails.overnightWeekend,
+    // Motels with their own hours (stayHours) get labels built from them
+    dailyLabel: motelConfig.stayHours?.daily
+      ? replaceVars(t.suiteDetails.dailyRateHours, { hours: formatHourRange(motelConfig.stayHours.daily, language) })
+      : t.suiteDetails.dailyRate,
+    overnightWeekdayLabel: motelConfig.stayHours?.overnight
+      ? replaceVars(t.suiteDetails.overnightHours, { hours: formatHourRange(motelConfig.stayHours.overnight, language) })
+      : t.suiteDetails.overnightWeekday,
+    overnightWeekendLabel: motelConfig.stayHours?.overnight
+      ? replaceVars(t.suiteDetails.overnightHours, { hours: formatHourRange(motelConfig.stayHours.overnight, language) })
+      : unit?.weekendOvernightStart === 'evening' ? t.suiteDetails.overnightWeekday : t.suiteDetails.overnightWeekend,
     fractionalBookingWindows,
     hours: {
       weekdays: t.suiteDetails.weekdayHours,
