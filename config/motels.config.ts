@@ -1280,17 +1280,6 @@ export const motelsConfig: MotelsConfigMap = {
       overnight: [20, 12],
     },
 
-    // Reservations stay on Softo's engine. The fractional period id is the
-    // same for every suite (seen in the site's own links on 2026-12-17); other
-    // periods are chosen on the engine's calendar. When uniquemotel.com moves
-    // to this LP (stage 2) the engine needs a host of its own and only
-    // baseUrl changes here.
-    booking: {
-      baseUrl: 'https://uniquemotel.com',
-      unitSlug: 'unique-hialeah',
-      fractionalPeriodId: 'c64bc4b5-2389-439b-ab23-390e32409c49',
-    },
-
     seo: {
       title: 'UNIQUE Motel - The Best of Miami',
       description: 'Unique Motel in Hialeah, FL: themed suites with jacuzzi, pool, pole dance and disco lights, by the hour, overnight or by the day.',

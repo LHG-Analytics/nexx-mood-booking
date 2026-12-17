@@ -190,11 +190,6 @@ export interface MotelConfig {
    */
   units?: MotelUnit[];
   /**
-   * The motel's own online booking engine, if it has one. Links are
-   * {baseUrl}/{locale}/{unitSlug}/{suiteId}/go?period={fractionalPeriodId}
-   * (book now) and .../schedule (choose date and period).
-   */
-  /**
    * Check-in/check-out hours (24h clock, [start, end]) for motels whose daily
    * and overnight stays differ from the network's default labels. Overnight
    * applies to weekdays and weekends.
@@ -202,11 +197,6 @@ export interface MotelConfig {
   stayHours?: {
     daily?: [number, number];
     overnight?: [number, number];
-  };
-  booking?: {
-    baseUrl: string;
-    unitSlug: string;
-    fractionalPeriodId?: string;
   };
 }
 
