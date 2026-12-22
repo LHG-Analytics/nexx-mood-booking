@@ -1,12 +1,13 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Star, ArrowLeft, Tv, Radio, Droplets, Wine, Users, Sofa, Bath, Frame, Cross, ZoomIn, ChevronLeft, ChevronRight, Lightbulb, Car, Waves, Sparkles, Palette } from "lucide-react";
+import { Star, ArrowLeft, Tv, Radio, Droplets, Wine, Users, Sofa, Bath, Frame, Cross, ZoomIn, ChevronLeft, ChevronRight, Lightbulb, Car, Waves, Palette } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useCallback, useRef, useEffect } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import { useLanguage, translateWithVars } from "@/contexts/LanguageContext";
+import { useMotel } from "@/contexts/MotelContext";
 import Footer from "@/components/Footer";
 import { PhotoLightbox } from "@/components/PhotoLightbox";
 import { getImageAlt } from "@/lib/imageAlt";
@@ -39,8 +40,6 @@ interface Suite {
   unitId?: string;
   unitName?: string; // e.g. "Nexx Motel Homestead", for motels with several units
   phone: string;
-  dailyLabel: string;
-  overnightWeekdayLabel: string;
   overnightWeekendLabel: string; // Weekend overnight starts at 11PM or 2AM depending on the unit
   fractionalBookingWindows?: string; // Already formatted, e.g. "8 AM–11 AM, 4 PM–7 PM and 11 PM–2 AM"
 }
@@ -68,12 +67,15 @@ const amenityIcons: Record<string, React.ComponentType<{ className?: string }>> 
   "MOOD LIGHTING": Lightbulb,
   "PRIVATE GARAGE": Car,
   "SWIMMING POOL": Waves,
-  "DISCO BALL": Sparkles,
   "MODERN DECORATION": Palette,
 };
 
 export default function SuiteDetailsClient({ suite }: { suite: Suite }) {
   const { t, locale, language } = useLanguage();
+  const config = useMotel();
+  const fractionalLabel = config.fractionalHours
+    ? translateWithVars(t.suiteDetails.fractionalHoursRate, { hours: String(config.fractionalHours) })
+    : t.suiteDetails.fractionalRate;
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
   const thumbnailRefs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -281,8 +283,14 @@ export default function SuiteDetailsClient({ suite }: { suite: Suite }) {
               >
                 <h2 className="mb-2 text-xl font-bold text-foreground sm:mb-3 sm:text-2xl md:mb-4 md:text-3xl">{t.suiteDetails.hours}</h2>
                 <div className="space-y-2 sm:space-y-3">
-                  <p className="text-sm text-muted-foreground sm:text-base md:text-lg">{suite.hours.weekdays}</p>
-                  <p className="text-sm text-muted-foreground sm:text-base md:text-lg">{suite.hours.weekend}</p>
+                  {config.alwaysOpenNotice ? (
+                    <p className="text-sm text-foreground sm:text-base md:text-lg">{t.suiteDetails.alwaysOpen}</p>
+                  ) : (
+                    <>
+                      <p className="text-sm text-muted-foreground sm:text-base md:text-lg">{suite.hours.weekdays}</p>
+                      <p className="text-sm text-muted-foreground sm:text-base md:text-lg">{suite.hours.weekend}</p>
+                    </>
+                  )}
                   {suite.fractionalBookingWindows && (
                     <p className="text-sm text-foreground sm:text-base md:text-lg">
                       {translateWithVars(t.suiteDetails.fractionalBookingWindows, { windows: suite.fractionalBookingWindows })}
@@ -329,19 +337,19 @@ export default function SuiteDetailsClient({ suite }: { suite: Suite }) {
                 <p className="mb-4 text-xs text-muted-foreground sm:mb-5 sm:text-sm md:mb-6 md:text-base">{suite.hours.weekdays}</p>
                 <div className="space-y-2.5 sm:space-y-3 md:space-y-4">
                   <div className="flex items-center justify-between rounded-xl bg-secondary/50 p-3 sm:p-4">
-                    <span className="text-xs font-medium text-foreground sm:text-sm md:text-base">{t.suiteDetails.fractionalRate}</span>
+                    <span className="text-xs font-medium text-foreground sm:text-sm md:text-base">{fractionalLabel}</span>
                     <span className="text-xl font-bold text-primary md:text-2xl">
                       ${suite.pricing.weekdays.fractional}
                     </span>
                   </div>
                   <div className="flex items-center justify-between rounded-xl bg-secondary/50 p-3 sm:p-4">
-                    <span className="text-xs font-medium text-foreground sm:text-sm md:text-base">{suite.dailyLabel}</span>
+                    <span className="text-xs font-medium text-foreground sm:text-sm md:text-base">{t.suiteDetails.dailyRate}</span>
                     <span className="text-xl font-bold text-primary md:text-2xl">
                       ${suite.pricing.weekdays.daily}
                     </span>
                   </div>
                   <div className="flex items-center justify-between rounded-xl bg-secondary/50 p-3 sm:p-4">
-                    <span className="text-xs font-medium text-foreground sm:text-sm md:text-base">{suite.overnightWeekdayLabel}</span>
+                    <span className="text-xs font-medium text-foreground sm:text-sm md:text-base">{t.suiteDetails.overnightWeekday}</span>
                     <span className="text-xl font-bold text-primary md:text-2xl">
                       ${suite.pricing.weekdays.overnight}
                     </span>
@@ -360,13 +368,13 @@ export default function SuiteDetailsClient({ suite }: { suite: Suite }) {
                 <p className="mb-4 text-xs text-muted-foreground sm:mb-5 sm:text-sm md:mb-6 md:text-base">{suite.hours.weekend}</p>
                 <div className="space-y-2.5 sm:space-y-3 md:space-y-4">
                   <div className="flex items-center justify-between rounded-xl bg-secondary/50 p-3 sm:p-4">
-                    <span className="text-xs font-medium text-foreground sm:text-sm md:text-base">{t.suiteDetails.fractionalRate}</span>
+                    <span className="text-xs font-medium text-foreground sm:text-sm md:text-base">{fractionalLabel}</span>
                     <span className="text-xl font-bold text-primary md:text-2xl">
                       ${suite.pricing.weekend.fractional}
                     </span>
                   </div>
                   <div className="flex items-center justify-between rounded-xl bg-secondary/50 p-3 sm:p-4">
-                    <span className="text-xs font-medium text-foreground sm:text-sm md:text-base">{suite.dailyLabel}</span>
+                    <span className="text-xs font-medium text-foreground sm:text-sm md:text-base">{t.suiteDetails.dailyRate}</span>
                     <span className="text-xl font-bold text-primary md:text-2xl">
                       ${suite.pricing.weekend.daily}
                     </span>

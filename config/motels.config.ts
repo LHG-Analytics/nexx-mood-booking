@@ -1,4 +1,35 @@
-import { MotelsConfigMap } from '@/types/motel';
+import type { MotelsConfigMap, SuitePricing } from '@/types/motel';
+
+// Team price table of 2026-12-22. Weekdays: Sunday 11PM to Friday 7AM; weekend: the rest
+const uniqueRates: Record<'soft' | 'unique' | 'unique-plus' | 'jacuzzi-vip' | '305' | 'pool', SuitePricing> = {
+  soft: {
+    weekdays: { fractional: 49, daily: 218, overnight: 109 },
+    weekend: { fractional: 52, daily: 238, overnight: 119 },
+  },
+  unique: {
+    weekdays: { fractional: 55, daily: 230, overnight: 115 },
+    weekend: { fractional: 59, daily: 250, overnight: 125 },
+  },
+  'unique-plus': {
+    weekdays: { fractional: 59, daily: 235, overnight: 118 },
+    weekend: { fractional: 62, daily: 258, overnight: 129 },
+  },
+  'jacuzzi-vip': {
+    weekdays: { fractional: 85, daily: 288, overnight: 144 },
+    weekend: { fractional: 89, daily: 318, overnight: 159 },
+  },
+  '305': {
+    weekdays: { fractional: 109, daily: 384, overnight: 192 },
+    weekend: { fractional: 119, daily: 398, overnight: 204 },
+  },
+  pool: {
+    weekdays: { fractional: 195, daily: 558, overnight: 279 },
+    weekend: { fractional: 219, daily: 598, overnight: 299 },
+  },
+};
+
+// Amenities every Unique suite has; each suite lists its own first
+const uniqueCommonAmenities = ['TV', 'RADIO', 'MINI BAR', 'MIRRORED CEILING', 'MOOD LIGHTING'];
 
 /**
  * Central configuration for all motels
@@ -1129,15 +1160,10 @@ export const motelsConfig: MotelsConfigMap = {
       favicon: '/assets/unique/favicon/favicon-32x32.png',
     },
 
-    // Prices as published on uniquemotel.com on 2026-12-17/18: fractional from
-    // the "go now" list (Thu night), daily and overnight from Fri 12/18. The
-    // site shows prices per date and does not publish weekday/weekend tables,
-    // so weekend repeats weekday until operations confirms both (TODO).
-    // Its Dayuse period has no slot in this template yet.
     suites: [
       {
         id: 'soft',
-        name: 'Suite Soft',
+        name: 'Unique Soft',
         image: '/assets/unique/suite-soft/principal.webp',
         images: [
           '/assets/unique/suite-soft/principal.webp',
@@ -1146,52 +1172,56 @@ export const motelsConfig: MotelsConfigMap = {
           '/assets/unique/suite-soft/room-3.webp',
           '/assets/unique/suite-soft/room-4.webp',
           '/assets/unique/suite-soft/room-5.webp',
+          '/assets/unique/suite-soft/room-6.webp',
+          '/assets/unique/suite-soft/room-7.webp',
         ],
-        price: 45, // Lowest price (fractional weekday)
+        price: uniqueRates.soft.weekdays.fractional,
         rating: 5,
-        amenities: ['DISCO BALL', 'CRYSTAL SHOWER', 'MODERN DECORATION', 'MINI BAR', 'TV', 'RADIO'],
-        pricing: {
-          weekdays: { fractional: 45, daily: 218, overnight: 150 },
-          weekend: { fractional: 45, daily: 218, overnight: 150 }, // TODO confirm weekend prices
-        },
+        amenities: ['ONE SHOWER', ...uniqueCommonAmenities],
+        pricing: uniqueRates.soft,
       },
       {
         id: 'unique',
-        name: 'Suite Unique',
+        name: 'Unique Suite',
         image: '/assets/unique/suite-unique/principal.webp',
         images: [
           '/assets/unique/suite-unique/principal.webp',
           '/assets/unique/suite-unique/room-1.webp',
           '/assets/unique/suite-unique/room-2.webp',
           '/assets/unique/suite-unique/room-3.webp',
+          '/assets/unique/suite-unique/room-4.webp',
+          '/assets/unique/suite-unique/room-5.webp',
+          '/assets/unique/suite-unique/room-6.webp',
+          '/assets/unique/suite-unique/room-7.webp',
         ],
-        price: 49, // Lowest price (fractional weekday)
+        price: uniqueRates.unique.weekdays.fractional,
         rating: 5,
-        amenities: ['POLE DANCE', 'LOVE SEAT', 'DISCO BALL', 'CRYSTAL SHOWER', 'MODERN DECORATION', 'MINI BAR', 'TV', 'RADIO'],
-        pricing: {
-          weekdays: { fractional: 49, daily: 225, overnight: 155 },
-          weekend: { fractional: 49, daily: 225, overnight: 155 }, // TODO confirm weekend prices
-        },
+        amenities: ['ONE SHOWER', 'LOVE SEAT', 'POLE DANCE', ...uniqueCommonAmenities],
+        pricing: uniqueRates.unique,
       },
       {
         id: 'unique-plus',
-        name: 'Suite Unique Plus',
+        name: 'Unique Plus',
         image: '/assets/unique/suite-unique-plus/principal.webp',
         images: [
           '/assets/unique/suite-unique-plus/principal.webp',
           '/assets/unique/suite-unique-plus/room-1.webp',
+          '/assets/unique/suite-unique-plus/room-2.webp',
+          '/assets/unique/suite-unique-plus/room-3.webp',
+          '/assets/unique/suite-unique-plus/room-4.webp',
+          '/assets/unique/suite-unique-plus/room-5.webp',
+          '/assets/unique/suite-unique-plus/room-6.webp',
+          '/assets/unique/suite-unique-plus/room-7.webp',
+          '/assets/unique/suite-unique-plus/room-8.webp',
         ],
-        price: 55, // Lowest price (fractional weekday)
+        price: uniqueRates['unique-plus'].weekdays.fractional,
         rating: 5,
-        amenities: ['POLE DANCE', 'LOVE SEAT', 'DOUBLE SHOWER', 'DISCO BALL', 'MODERN DECORATION', 'MINI BAR', 'TV', 'RADIO'],
-        pricing: {
-          weekdays: { fractional: 55, daily: 238, overnight: 161 },
-          weekend: { fractional: 55, daily: 238, overnight: 161 }, // TODO confirm weekend prices
-        },
+        amenities: ['DOUBLE SHOWER', 'LOVE SEAT', 'POLE DANCE', ...uniqueCommonAmenities],
+        pricing: uniqueRates['unique-plus'],
       },
       {
         id: 'jacuzzi-vip',
-        name: 'Suite Jacuzzi VIP',
+        name: 'Jacuzzi VIP',
         image: '/assets/unique/suite-jacuzzi-vip/principal.webp',
         images: [
           '/assets/unique/suite-jacuzzi-vip/principal.webp',
@@ -1203,34 +1233,36 @@ export const motelsConfig: MotelsConfigMap = {
           '/assets/unique/suite-jacuzzi-vip/room-6.webp',
           '/assets/unique/suite-jacuzzi-vip/room-7.webp',
           '/assets/unique/suite-jacuzzi-vip/room-8.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-9.webp',
         ],
-        price: 79, // Lowest price (fractional weekday)
+        price: uniqueRates['jacuzzi-vip'].weekdays.fractional,
         rating: 5,
-        amenities: ['JACUZZI', 'POLE DANCE', 'LOVE SEAT', 'DOUBLE SHOWER', 'PRIVATE GARAGE', 'DISCO BALL', 'MODERN DECORATION', 'MINI BAR', 'TV', 'RADIO'],
-        pricing: {
-          weekdays: { fractional: 79, daily: 285, overnight: 194 },
-          weekend: { fractional: 79, daily: 285, overnight: 194 }, // TODO confirm weekend prices
-        },
+        amenities: ['DOUBLE SHOWER', 'LOVE SEAT', 'POLE DANCE', 'JACUZZI', 'PRIVATE GARAGE', ...uniqueCommonAmenities],
+        pricing: uniqueRates['jacuzzi-vip'],
       },
       {
         id: '305',
         name: 'Suite 305',
-        image: '/assets/unique/suite-305/room-1.webp',
+        image: '/assets/unique/suite-305/principal.webp',
         images: [
-          '/assets/unique/suite-305/room-1.webp',
           '/assets/unique/suite-305/principal.webp',
+          '/assets/unique/suite-305/room-1.webp',
+          '/assets/unique/suite-305/room-2.webp',
+          '/assets/unique/suite-305/room-3.webp',
+          '/assets/unique/suite-305/room-4.webp',
+          '/assets/unique/suite-305/room-5.webp',
+          '/assets/unique/suite-305/room-6.webp',
+          '/assets/unique/suite-305/room-7.webp',
+          '/assets/unique/suite-305/room-8.webp',
         ],
-        price: 105, // Lowest price (fractional weekday)
+        price: uniqueRates['305'].weekdays.fractional,
         rating: 5,
-        amenities: ['JACUZZI', 'POLE DANCE', 'LOVE SEAT', 'DOUBLE SHOWER', 'DISCO BALL', 'MODERN DECORATION', 'MINI BAR', 'TV', 'RADIO'],
-        pricing: {
-          weekdays: { fractional: 105, daily: 398, overnight: 259 },
-          weekend: { fractional: 105, daily: 398, overnight: 259 }, // TODO confirm weekend prices
-        },
+        amenities: ['DOUBLE SHOWER', 'LOVE SEAT', 'POLE DANCE', 'JACUZZI', 'MODERN DECORATION', ...uniqueCommonAmenities],
+        pricing: uniqueRates['305'],
       },
       {
         id: 'pool',
-        name: 'Suite Pool',
+        name: 'Pool Suite',
         image: '/assets/unique/suite-pool/principal.webp',
         images: [
           '/assets/unique/suite-pool/principal.webp',
@@ -1243,13 +1275,10 @@ export const motelsConfig: MotelsConfigMap = {
           '/assets/unique/suite-pool/room-7.webp',
           '/assets/unique/suite-pool/room-8.webp',
         ],
-        price: 185, // Lowest price (fractional weekday)
+        price: uniqueRates.pool.weekdays.fractional,
         rating: 5,
-        amenities: ['SWIMMING POOL', 'JACUZZI', 'POLE DANCE', 'LOVE SEAT', 'DOUBLE SHOWER', 'PRIVATE GARAGE', 'DISCO BALL', 'MODERN DECORATION', 'MINI BAR', 'TV', 'RADIO'],
-        pricing: {
-          weekdays: { fractional: 185, daily: 598, overnight: 389 },
-          weekend: { fractional: 185, daily: 598, overnight: 389 }, // TODO confirm weekend prices
-        },
+        amenities: ['DOUBLE SHOWER', 'LOVE SEAT', 'POLE DANCE', 'SWIMMING POOL', 'PRIVATE GARAGE', ...uniqueCommonAmenities],
+        pricing: uniqueRates.pool,
       },
     ],
 
@@ -1268,21 +1297,17 @@ export const motelsConfig: MotelsConfigMap = {
       instagram: '@uniquemotel',
       instagramUrl: 'https://www.instagram.com/uniquemotel',
       mapsUrl: 'https://maps.google.com/?q=555+E+Okeechobee+Rd,+Hialeah,+FL+33010',
-      // TODO the current site states no front-desk hours; confirm before launch
       hours: '24/7',
     },
 
     importantInfoExtras: ['flexibleRates'],
 
-    // As on uniquemotel.com: daily 3PM to midnight, overnight 8PM to noon
-    stayHours: {
-      daily: [15, 0],
-      overnight: [20, 12],
-    },
+    fractionalHours: 3,
+    alwaysOpenNotice: true,
 
     seo: {
       title: 'UNIQUE Motel - The Best of Miami',
-      description: 'Unique Motel in Hialeah, FL: themed suites with jacuzzi, pool, pole dance and disco lights, by the hour, overnight or by the day.',
+      description: 'Unique Motel in Hialeah, FL: themed suites with jacuzzi, pool, pole dance and mood lighting, by the hour, overnight or by the day.',
       keywords: ['unique motel', 'motel unique', 'unique motel hialeah', 'hialeah motel', 'motel with pool miami', 'motel jacuzzi hialeah'],
       organizationName: 'Nexx Motels',
       // Test phase: stay out of search engines until uniquemotel.com points here (stage 2)

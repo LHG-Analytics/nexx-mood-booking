@@ -123,15 +123,15 @@ const MOTEL_CONTEXT: Record<string, {
     bestFor: [
       'Couples in Hialeah looking for themed suites with jacuzzi or a private pool',
       'Short stays (fractional), overnight or full-day rentals',
-      'Suites with pole dance, love seat and disco lights',
+      'Suites with pole dance, love seat and mood lighting',
     ],
     marketPosition:
-      'Unique Motel on E Okeechobee Rd in Hialeah offers six themed suites, from the Soft suite to the Pool suite with its own swimming pool and jacuzzi. Part of the Nexx Motels network.',
+      'Unique Motel on E Okeechobee Rd in Hialeah offers six themed suites, from Unique Soft to the Pool Suite with its own swimming pool. Part of the Nexx Motels network.',
     nearbyAreas: ['Hialeah', 'Miami Springs', 'Miami Lakes', 'Doral'],
     faq: [
       {
         q: 'Is there a motel with a private pool in Hialeah?',
-        a: 'Yes — the Pool suite at Unique Motel, 555 E Okeechobee Rd, has a private swimming pool and jacuzzi.',
+        a: 'Yes — the Pool Suite at Unique Motel, 555 E Okeechobee Rd, has a private swimming pool.',
       },
     ],
   },
@@ -168,14 +168,14 @@ const MOTEL_CONTEXT: Record<string, {
   },
 };
 
-function formatSuitePricing(suite: Suite): string {
+function formatSuitePricing(suite: Suite, fractionalLabel: string): string {
   if (!suite.pricing) {
     return `    From $${suite.price}`;
   }
   const { weekdays, weekend } = suite.pricing;
   return [
-    `    Weekday  — Fractional: $${weekdays.fractional} | Overnight: $${weekdays.overnight} | Daily: $${weekdays.daily}`,
-    `    Weekend  — Fractional: $${weekend.fractional} | Overnight: $${weekend.overnight} | Daily: $${weekend.daily}`,
+    `    Weekday  — ${fractionalLabel}: $${weekdays.fractional} | Overnight: $${weekdays.overnight} | Daily: $${weekdays.daily}`,
+    `    Weekend  — ${fractionalLabel}: $${weekend.fractional} | Overnight: $${weekend.overnight} | Daily: $${weekend.daily}`,
   ].join('\n');
 }
 
@@ -237,11 +237,13 @@ function suiteLabel(config: MotelConfig, suite: Suite): string {
 function formatSuiteDetails(config: MotelConfig): string {
   const lines: string[] = [];
 
+  const fractionalLabel = config.fractionalHours ? `${config.fractionalHours} hours` : 'Fractional';
+
   for (const suite of config.suites) {
     lines.push(`#### ${suiteLabel(config, suite)}`);
     lines.push(`- Amenities: ${suite.amenities.join(', ')}`);
     lines.push('- Pricing:');
-    lines.push(formatSuitePricing(suite));
+    lines.push(formatSuitePricing(suite, fractionalLabel));
     lines.push('');
   }
 

@@ -691,14 +691,24 @@ export const imageAlts: Record<string, Record<Language, string>> = {
     es: 'Baño con lavabo de sobreponer, espejo iluminado y ducha de vidrio con azulejos beige',
   },
   '/assets/unique/suite-soft/room-4.webp': {
-    en: 'Desk with black chairs, wall mirrors and bed in a purple-lit room',
-    pt: 'Bancada com cadeiras pretas, espelhos na parede e cama em ambiente com luz roxa',
-    es: 'Escritorio con sillas negras, espejos en la pared y cama en un ambiente con luz morada',
+    en: 'Double bed on a lit platform with wood-panel wall, mirrored ceiling, minibar and glass shower',
+    pt: 'Cama de casal em base iluminada, parede de madeira, teto espelhado, frigobar e box de vidro',
+    es: 'Cama doble en base iluminada, pared de madera, techo con espejo, minibar y ducha de vidrio',
   },
   '/assets/unique/suite-soft/room-5.webp': {
-    en: 'Close view of white pillows and the bed, with branded towels in the shower',
-    pt: 'Detalhe dos travesseiros brancos e da cama, com toalhas da marca no box',
-    es: 'Detalle de las almohadas blancas y la cama, con toallas de la marca en la ducha',
+    en: 'Glass-enclosed shower with green and beige tiles right beside the double bed',
+    pt: 'Box de vidro com azulejos verdes e bege ao lado da cama de casal',
+    es: 'Ducha de vidrio con azulejos verdes y beige junto a la cama doble',
+  },
+  '/assets/unique/suite-soft/room-6.webp': {
+    en: 'Amber-walled room with wall-mounted TV, black desk with two chairs and dark curtains',
+    pt: 'Quarto de paredes âmbar com TV na parede, mesa preta com duas cadeiras e cortinas escuras',
+    es: 'Habitación de paredes ámbar con TV en la pared, mesa negra con dos sillas y cortinas oscuras',
+  },
+  '/assets/unique/suite-soft/room-7.webp': {
+    en: 'Bathroom with vessel sink, illuminated mirror and glass shower with branded towels',
+    pt: 'Banheiro com cuba de apoio, espelho iluminado e box de vidro com toalhas da marca',
+    es: 'Baño con lavabo sobre encimera, espejo iluminado y ducha de vidrio con toallas de la marca',
   },
   '/assets/unique/suite-unique/principal.webp': {
     en: 'Double bed in front of an orange headboard and vivid abstract wall mural',
@@ -711,14 +721,34 @@ export const imageAlts: Record<string, Record<Language, string>> = {
     es: 'Vista amplia con cama, mural abstracto, barra de pole y sillón de estampado cebra',
   },
   '/assets/unique/suite-unique/room-2.webp': {
-    en: 'Branded white pillows on the bed, with towels hanging in the glass shower',
-    pt: 'Travesseiros brancos com a marca sobre a cama e toalhas penduradas no box de vidro',
-    es: 'Almohadas blancas con la marca sobre la cama y toallas colgadas en la ducha de vidrio',
+    en: 'Bed under an orange abstract mural and ceiling mirror, with a zebra-print love seat',
+    pt: 'Cama sob mural abstrato laranja e espelho no teto, com love seat de estampa zebra',
+    es: 'Cama bajo mural abstracto naranja y espejo en el techo, con love seat de estampado cebra',
   },
   '/assets/unique/suite-unique/room-3.webp': {
-    en: 'Desk with black chairs, pole and wall mirrors beside dark curtains',
-    pt: 'Bancada com cadeiras pretas, barra de pole e espelhos na parede ao lado de cortinas escuras',
-    es: 'Escritorio con sillas negras, barra de pole y espejos en la pared junto a cortinas oscuras',
+    en: 'Glass shower with branded towels next to a wooden vanity with vessel sink and mirror',
+    pt: 'Box de vidro com toalhas da marca ao lado de bancada de madeira com cuba e espelho',
+    es: 'Ducha de vidrio con toallas de la marca junto a un mueble de madera con lavabo y espejo',
+  },
+  '/assets/unique/suite-unique/room-4.webp': {
+    en: 'Spacious suite with bed, brown leaf-pattern mural, wall mirrors and pole',
+    pt: 'Suíte ampla com cama, mural marrom de folhas, espelhos na parede e barra de pole dance',
+    es: 'Suite amplia con cama, mural marrón de hojas, espejos en la pared y barra de pole dance',
+  },
+  '/assets/unique/suite-unique/room-5.webp': {
+    en: 'Bed with rose petals and branded pillows in front of a brown leaf-pattern mural',
+    pt: 'Cama com pétalas de rosa e travesseiros da marca diante de mural marrom de folhas',
+    es: 'Cama con pétalos de rosa y almohadas de la marca ante un mural marrón de hojas',
+  },
+  '/assets/unique/suite-unique/room-6.webp': {
+    en: 'Bed with rose petals, wall-mounted TV, minibar, desk with white chairs and pole',
+    pt: 'Cama com pétalas de rosa, TV na parede, frigobar, mesa com cadeiras brancas e barra de pole dance',
+    es: 'Cama con pétalos de rosa, TV en la pared, minibar, mesa con sillas blancas y barra de pole dance',
+  },
+  '/assets/unique/suite-unique/room-7.webp': {
+    en: 'Teal-tiled glass shower with branded towels beside a vanity with rose petals',
+    pt: 'Box de vidro com azulejos verde-azulados e toalhas da marca ao lado de bancada com pétalas de rosa',
+    es: 'Ducha de vidrio con azulejos verde azulado y toallas de la marca junto a un lavabo con pétalos de rosa',
   },
   '/assets/unique/suite-unique-plus/principal.webp': {
     en: 'Double bed with a heart of rose petals before a sculpted blue LED wall',
@@ -729,6 +759,41 @@ export const imageAlts: Record<string, Record<Language, string>> = {
     en: 'Wide view with zebra-print sofa, desk with white chairs, bed and pole',
     pt: 'Vista ampla com sofá zebrado, mesa com cadeiras brancas, cama e barra de pole',
     es: 'Vista amplia con sofá de estampado cebra, mesa con sillas blancas, cama y barra de pole',
+  },
+  '/assets/unique/suite-unique-plus/room-2.webp': {
+    en: 'Blue-lit suite with zebra-print love seat, pole, TV and bed with a heart of rose petals',
+    pt: 'Suíte com luz azul, love seat de estampa zebra, barra de pole dance, TV e cama com coração de pétalas',
+    es: 'Suite con luz azul, love seat de estampado cebra, barra de pole dance, TV y cama con corazón de pétalos',
+  },
+  '/assets/unique/suite-unique-plus/room-3.webp': {
+    en: 'Red bed with rose petals, black-and-white couple mural and zebra-print love seat',
+    pt: 'Cama vermelha com pétalas de rosa, mural de casal em preto e branco e love seat de zebra',
+    es: 'Cama roja con pétalos de rosa, mural de pareja en blanco y negro y love seat de cebra',
+  },
+  '/assets/unique/suite-unique-plus/room-4.webp': {
+    en: 'Red-tiled glass shower next to a TV in a red frame, with the bed in the foreground',
+    pt: 'Box de vidro com azulejos vermelhos ao lado de TV com moldura vermelha e cama à frente',
+    es: 'Ducha de vidrio con azulejos rojos junto a una TV con marco rojo y la cama en primer plano',
+  },
+  '/assets/unique/suite-unique-plus/room-5.webp': {
+    en: 'Bed with rose petals under a mirrored ceiling, facing a black-and-white couple mural',
+    pt: 'Cama com pétalas de rosa sob teto espelhado, diante de mural de casal em preto e branco',
+    es: 'Cama con pétalos de rosa bajo techo con espejo, ante un mural de pareja en blanco y negro',
+  },
+  '/assets/unique/suite-unique-plus/room-6.webp': {
+    en: 'Bed with a glowing violet headboard, built-in table with chairs and mirrored ceiling',
+    pt: 'Cama com cabeceira violeta iluminada, mesa integrada com cadeiras e teto espelhado',
+    es: 'Cama con cabecero violeta iluminado, mesa integrada con sillas y techo con espejo',
+  },
+  '/assets/unique/suite-unique-plus/room-7.webp': {
+    en: 'Bed with rose petals, table with black chairs and pole corner with sparkling lights',
+    pt: 'Cama com pétalas de rosa, mesa com cadeiras pretas e canto do pole dance com pontos de luz',
+    es: 'Cama con pétalos de rosa, mesa con sillas negras y rincón de pole dance con puntos de luz',
+  },
+  '/assets/unique/suite-unique-plus/room-8.webp': {
+    en: 'Blue and gray tiled glass shower beside a black vessel sink with mirror and towels',
+    pt: 'Box de vidro com azulejos azuis e cinza ao lado de cuba preta com espelho e toalhas',
+    es: 'Ducha de vidrio con azulejos azules y grises junto a un lavabo negro con espejo y toallas',
   },
   '/assets/unique/suite-jacuzzi-vip/principal.webp': {
     en: 'Purple-lit suite with a large white jacuzzi, glass partition and double bed behind',
@@ -761,9 +826,9 @@ export const imageAlts: Record<string, Record<Language, string>> = {
     es: 'Vista amplia de una suite con luz roja, jacuzzi, cama, pared de espejo y barra',
   },
   '/assets/unique/suite-jacuzzi-vip/room-6.webp': {
-    en: 'Violet-lit suite with double bed, bar counter with chairs and glass-walled shower',
-    pt: 'Suíte com luz violeta, cama de casal, bancada com cadeiras e box de vidro',
-    es: 'Suite con luz violeta, cama doble, barra con sillas y ducha con paredes de vidrio',
+    en: 'Private garage with blue walls, tiled floor and a door at the back',
+    pt: 'Garagem privativa com paredes azuis, piso de cerâmica e porta ao fundo',
+    es: 'Garaje privado con paredes azules, piso de cerámica y puerta al fondo',
   },
   '/assets/unique/suite-jacuzzi-vip/room-7.webp': {
     en: 'Bubble-filled jacuzzi in the foreground with the bed and bar counter behind',
@@ -774,6 +839,56 @@ export const imageAlts: Record<string, Record<Language, string>> = {
     en: 'Bed with rose petals and folded towel before an LED-lit navy headboard',
     pt: 'Cama com pétalas de rosa e toalha dobrada diante de cabeceira azul-marinho com LED',
     es: 'Cama con pétalos de rosa y toalla doblada frente a un cabecero azul marino con LED',
+  },
+  '/assets/unique/suite-jacuzzi-vip/room-9.webp': {
+    en: 'Violet-lit suite with double bed, bar counter with chairs and glass-walled shower',
+    pt: 'Suíte com luz violeta, cama de casal, bancada com cadeiras e box de vidro',
+    es: 'Suite con luz violeta, cama doble, barra con sillas y ducha con paredes de vidrio',
+  },
+  '/assets/unique/suite-305/principal.webp': {
+    en: 'Suite in green and purple light with jacuzzi, bed in a curved alcove and pole',
+    pt: 'Suíte com luz verde e roxa, jacuzzi, cama em nicho curvo e barra de pole dance',
+    es: 'Suite con luz verde y morada, jacuzzi, cama en un nicho curvo y barra de pole dance',
+  },
+  '/assets/unique/suite-305/room-1.webp': {
+    en: 'Bed in a curved alcove with rose petals, marbled orange and blue walls and a ring swing',
+    pt: 'Cama em nicho curvo com pétalas de rosa, paredes marmorizadas em laranja e azul e balanço circular',
+    es: 'Cama en un nicho curvo con pétalos de rosa, paredes marmoladas en naranja y azul y columpio circular',
+  },
+  '/assets/unique/suite-305/room-2.webp': {
+    en: 'Blue suite with bed under a cluster of globe lamps, white table and ring swing',
+    pt: 'Suíte azul com cama sob conjunto de luminárias redondas, mesa branca e balanço circular',
+    es: 'Suite azul con cama bajo un conjunto de lámparas redondas, mesa blanca y columpio circular',
+  },
+  '/assets/unique/suite-305/room-3.webp': {
+    en: 'Red suite with a heart of rose petals on the bed under white globe lamps',
+    pt: 'Suíte vermelha com coração de pétalas de rosa na cama sob luminárias brancas redondas',
+    es: 'Suite roja con corazón de pétalos de rosa en la cama bajo lámparas blancas redondas',
+  },
+  '/assets/unique/suite-305/room-4.webp': {
+    en: 'Bed on a round platform in violet light, with the word PRUEVALO on the wall',
+    pt: 'Cama em plataforma redonda com luz violeta e a palavra PRUEVALO na parede',
+    es: 'Cama en plataforma redonda con luz violeta y la palabra PRUEVALO en la pared',
+  },
+  '/assets/unique/suite-305/room-5.webp': {
+    en: 'Bubbling jacuzzi with dark tiles and glass panel, by a mirror with large lettering',
+    pt: 'Jacuzzi com espuma, azulejos escuros e painel de vidro, junto a espelho com letras grandes',
+    es: 'Jacuzzi con espuma, azulejos oscuros y panel de vidrio, junto a un espejo con letras grandes',
+  },
+  '/assets/unique/suite-305/room-6.webp': {
+    en: 'Jacuzzi beside a black padded lounge platform with towels and wood-panel walls',
+    pt: 'Jacuzzi ao lado de plataforma acolchoada preta com toalhas e paredes de madeira',
+    es: 'Jacuzzi junto a una plataforma acolchada negra con toallas y paredes de madera',
+  },
+  '/assets/unique/suite-305/room-7.webp': {
+    en: 'Violet-lit area with a desk, mirrored wall and white marble double shower',
+    pt: 'Ambiente com luz violeta, bancada, parede espelhada e ducha dupla em mármore branco',
+    es: 'Espacio con luz violeta, escritorio, pared de espejo y ducha doble en mármol blanco',
+  },
+  '/assets/unique/suite-305/room-8.webp': {
+    en: 'Pole and zebra-print love seat beside the curved bed alcove and marbled walls',
+    pt: 'Barra de pole dance e love seat de zebra ao lado do nicho curvo da cama e paredes marmorizadas',
+    es: 'Barra de pole dance y love seat de cebra junto al nicho curvo de la cama y paredes marmoladas',
   },
   '/assets/unique/suite-pool/principal.webp': {
     en: 'Private indoor pool with waterfall, flamingo float and padded lounge platform',
@@ -819,15 +934,5 @@ export const imageAlts: Record<string, Record<Language, string>> = {
     en: 'Illuminated ring swing, pole and black chair, with the pool area behind glass',
     pt: 'Balanço em anel iluminado, barra de pole e poltrona preta, com a piscina atrás do vidro',
     es: 'Columpio de aro iluminado, barra de pole y sillón negro, con la piscina tras el vidrio',
-  },
-  '/assets/unique/suite-305/room-1.webp': {
-    en: 'Bed in a curved alcove with a blue and copper mural, pole, TV and glass shower',
-    pt: 'Cama em nicho curvo com mural azul e cobre, pole dance, TV e box de vidro',
-    es: 'Cama en un nicho curvo con mural azul y cobre, barra de pole, TV y ducha de vidrio',
-  },
-  '/assets/unique/suite-305/principal.webp': {
-    en: 'Bed with white pillows bathed in purple light and disco-ball dots',
-    pt: 'Cama com travesseiros brancos sob luz roxa e pontos de luz de globo',
-    es: 'Cama con almohadas blancas bajo luz morada y puntos de bola disco',
   },
 };
