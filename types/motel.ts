@@ -106,6 +106,8 @@ export interface MotelUnit {
   weekendOvernightStart: 'evening' | 'lateNight';
   /** Hours (24h clock, [start, end]) when a fractional stay can be booked, if limited */
   fractionalBookingWindows?: Array<[number, number]>;
+  /** Minimum age to rent at this unit, if it differs from the motel's */
+  minimumAge?: 18 | 21;
   /** The home page's hero photos while this unit is selected (falls back to assets.heroImages) */
   heroImages?: string[];
 }
@@ -182,6 +184,8 @@ export interface MotelConfig {
   suites: Suite[];
   contact: MotelContact;
   seo: MotelSEO;
+  /** Minimum age to rent a suite; 18 when not set */
+  minimumAge?: 18 | 21;
   importantInfoExtras?: ImportantInfoExtra[]; // Extra Important Info cards for this motel
   /**
    * Locations with their own suites (see MotelUnit). The first is the default and

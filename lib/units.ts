@@ -29,6 +29,11 @@ export function suitesForUnit(config: MotelConfig, unitId: string | undefined): 
   return config.suites.filter((suite) => suite.unitId === unitId);
 }
 
+/** Minimum age to rent: the unit's own, else the motel's, else 18 */
+export function getMinimumAge(config: MotelConfig, unitId: string | undefined): number {
+  return getUnit(config, unitId)?.minimumAge ?? config.minimumAge ?? 18;
+}
+
 /**
  * Address and phone of a unit. The first unit is the one in `contact`; the
  * others are in `contact.otherLocations`, matched by unitId.
