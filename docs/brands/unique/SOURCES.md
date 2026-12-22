@@ -19,9 +19,9 @@ All six suites use the professional photos the team shared on OneDrive on 2026-1
 | public/assets/unique/suite-soft/room-2.webp | UNIQUE SOFT/DMB - C-103- Unique Soft 126.jpg |
 | public/assets/unique/suite-soft/room-3.webp | UNIQUE SOFT/DMB - C-105- Unique Soft 126.jpg |
 | public/assets/unique/suite-soft/room-4.webp | UNIQUE SOFT/DMB - C-65- Unique Soft 128.jpg |
-| public/assets/unique/suite-soft/room-5.webp | UNIQUE SOFT/DMB - C-69- Unique Soft 128.jpg |
+| public/assets/unique/suite-soft/room-5.webp | Limpeza (chat)/Unique Soft Suite.png (C-69 with the glass cleaned, sent by the team on 2026-12-22) |
 | public/assets/unique/suite-soft/room-6.webp | UNIQUE SOFT/DMB - C-74- Unique Soft 128.jpg |
-| public/assets/unique/suite-soft/room-7.webp | UNIQUE SOFT/DMB - C-72- Unique Soft 128.jpg |
+| public/assets/unique/suite-soft/room-7.webp | Limpeza (chat)/Unique Soft Suite.1.png (C-72 with the glass cleaned, sent by the team on 2026-12-22) |
 | public/assets/unique/suite-unique/principal.webp | UNIQUE SUITE/DMB - C-15- Unique Suite 221.jpg |
 | public/assets/unique/suite-unique/room-1.webp | UNIQUE SUITE/DMB - C-1- Unique Suite 221.jpg |
 | public/assets/unique/suite-unique/room-2.webp | UNIQUE SUITE/DMB - C-4- Unique Suite 221.jpg |
@@ -67,5 +67,6 @@ All six suites use the professional photos the team shared on OneDrive on 2026-1
 | public/assets/unique/suite-pool/room-6.webp | POOL SUITE/DMB - C-180- Unique Pool Suite 133.jpg |
 | public/assets/unique/suite-pool/room-7.webp | POOL SUITE/DMB - C-171- Unique Pool Suite 133.jpg |
 | public/assets/unique/suite-pool/room-8.webp | POOL SUITE/DMB - C-173- Unique Pool Suite 133.jpg |
+| public/assets/unique/suite-pool/room-9.webp | JACUZZI VIP/DMB - C-125- Unique Jacuzzi Suites Garage.jpg, cropped to leave out the room number |
 
 Notes: each gallery mixes rooms of its category. Photos showing a bondage cross (Unique Plus 255, Suite 305 rooms 236 and 238) were left out because it is not in the team's amenity list.

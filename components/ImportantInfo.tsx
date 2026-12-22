@@ -1,8 +1,10 @@
 "use client";
 import { motion } from "framer-motion";
 import { CheckCircle2, Users, DollarSign, Wine, CalendarClock } from "lucide-react";
-import { useLanguage } from "@/contexts/LanguageContext";
+import { translateWithVars, useLanguage } from "@/contexts/LanguageContext";
 import { useMotel } from "@/contexts/MotelContext";
+import { useUnit } from "@/contexts/UnitContext";
+import { getMinimumAge } from "@/lib/units";
 import type { ImportantInfoExtra } from "@/types/motel";
 
 const extraIcons: Record<ImportantInfoExtra, typeof CalendarClock> = {
@@ -12,11 +14,12 @@ const extraIcons: Record<ImportantInfoExtra, typeof CalendarClock> = {
 const ImportantInfo = () => {
   const { t } = useLanguage();
   const config = useMotel();
+  const { unitId } = useUnit();
 
   const info = [
     {
       icon: CheckCircle2,
-      title: t.importantInfo.ageRequirement.title,
+      title: translateWithVars(t.importantInfo.ageRequirement.title, { age: String(getMinimumAge(config, unitId)) }),
       description: t.importantInfo.ageRequirement.description,
     },
     {

@@ -935,4 +935,9 @@ export const imageAlts: Record<string, Record<Language, string>> = {
     pt: 'Balanço em anel iluminado, barra de pole e poltrona preta, com a piscina atrás do vidro',
     es: 'Columpio de aro iluminado, barra de pole y sillón negro, con la piscina tras el vidrio',
   },
+  '/assets/unique/suite-pool/room-9.webp': {
+    en: 'Private garage with blue walls and tiled floor, with a door into the suite at the back',
+    pt: 'Garagem privativa com paredes azuis e piso de cerâmica, com porta para a suíte ao fundo',
+    es: 'Garaje privado con paredes azules y piso de cerámica, con puerta a la suite al fondo',
+  },
 };

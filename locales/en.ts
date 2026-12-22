@@ -120,7 +120,7 @@ export const en = {
     title: 'Important Information',
     subtitle: 'Please review our policies before booking',
     ageRequirement: {
-      title: 'Must be 18+ To Rent',
+      title: 'Must be {age}+ To Rent',
       description: 'Valid ID required at check-in',
     },
     occupancy: {

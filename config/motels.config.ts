@@ -1274,6 +1274,7 @@ export const motelsConfig: MotelsConfigMap = {
           '/assets/unique/suite-pool/room-6.webp',
           '/assets/unique/suite-pool/room-7.webp',
           '/assets/unique/suite-pool/room-8.webp',
+          '/assets/unique/suite-pool/room-9.webp',
         ],
         price: uniqueRates.pool.weekdays.fractional,
         rating: 5,
@@ -1300,6 +1301,7 @@ export const motelsConfig: MotelsConfigMap = {
       hours: '24/7',
     },
 
+    minimumAge: 21,
     importantInfoExtras: ['flexibleRates'],
 
     alwaysOpenNotice: true,
