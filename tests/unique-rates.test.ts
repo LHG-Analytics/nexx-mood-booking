@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { motelsConfig } from '../config/motels.config.ts';
 
 // Written out from the team's request of 2026-12-22, on purpose not imported from the config.
-// Rates are [3 hours, daily, overnight].
+// Rates are [fractional, daily, overnight].
 const common = ['TV', 'RADIO', 'MINI BAR', 'MIRRORED CEILING', 'MOOD LIGHTING'];
 const expected = [
   {
@@ -71,7 +71,6 @@ for (const want of expected) {
   });
 }
 
-test('Unique sells 3-hour stays and shows the 24/7 notice', () => {
-  assert.equal(unique.fractionalHours, 3);
+test('Unique shows the 24/7 notice', () => {
   assert.equal(unique.alwaysOpenNotice, true);
 });

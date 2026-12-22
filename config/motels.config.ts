@@ -1302,12 +1302,11 @@ export const motelsConfig: MotelsConfigMap = {
 
     importantInfoExtras: ['flexibleRates'],
 
-    fractionalHours: 3,
     alwaysOpenNotice: true,
 
     seo: {
       title: 'UNIQUE Motel - The Best of Miami',
-      description: 'Unique Motel in Hialeah, FL: themed suites with jacuzzi, pool, pole dance and mood lighting, by the hour, overnight or by the day.',
+      description: 'Unique Motel in Hialeah, FL: themed suites with jacuzzi, pool, pole dance and mood lighting, for short stays, overnight or by the day.',
       keywords: ['unique motel', 'motel unique', 'unique motel hialeah', 'hialeah motel', 'motel with pool miami', 'motel jacuzzi hialeah'],
       organizationName: 'Nexx Motels',
       // Test phase: stay out of search engines until uniquemotel.com points here (stage 2)

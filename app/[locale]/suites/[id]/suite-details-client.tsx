@@ -73,9 +73,6 @@ const amenityIcons: Record<string, React.ComponentType<{ className?: string }>> 
 export default function SuiteDetailsClient({ suite }: { suite: Suite }) {
   const { t, locale, language } = useLanguage();
   const config = useMotel();
-  const fractionalLabel = config.fractionalHours
-    ? translateWithVars(t.suiteDetails.fractionalHoursRate, { hours: String(config.fractionalHours) })
-    : t.suiteDetails.fractionalRate;
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
   const thumbnailRefs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -337,7 +334,7 @@ export default function SuiteDetailsClient({ suite }: { suite: Suite }) {
                 <p className="mb-4 text-xs text-muted-foreground sm:mb-5 sm:text-sm md:mb-6 md:text-base">{suite.hours.weekdays}</p>
                 <div className="space-y-2.5 sm:space-y-3 md:space-y-4">
                   <div className="flex items-center justify-between rounded-xl bg-secondary/50 p-3 sm:p-4">
-                    <span className="text-xs font-medium text-foreground sm:text-sm md:text-base">{fractionalLabel}</span>
+                    <span className="text-xs font-medium text-foreground sm:text-sm md:text-base">{t.suiteDetails.fractionalRate}</span>
                     <span className="text-xl font-bold text-primary md:text-2xl">
                       ${suite.pricing.weekdays.fractional}
                     </span>
@@ -368,7 +365,7 @@ export default function SuiteDetailsClient({ suite }: { suite: Suite }) {
                 <p className="mb-4 text-xs text-muted-foreground sm:mb-5 sm:text-sm md:mb-6 md:text-base">{suite.hours.weekend}</p>
                 <div className="space-y-2.5 sm:space-y-3 md:space-y-4">
                   <div className="flex items-center justify-between rounded-xl bg-secondary/50 p-3 sm:p-4">
-                    <span className="text-xs font-medium text-foreground sm:text-sm md:text-base">{fractionalLabel}</span>
+                    <span className="text-xs font-medium text-foreground sm:text-sm md:text-base">{t.suiteDetails.fractionalRate}</span>
                     <span className="text-xl font-bold text-primary md:text-2xl">
                       ${suite.pricing.weekend.fractional}
                     </span>

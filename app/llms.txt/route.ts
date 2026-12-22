@@ -168,14 +168,14 @@ const MOTEL_CONTEXT: Record<string, {
   },
 };
 
-function formatSuitePricing(suite: Suite, fractionalLabel: string): string {
+function formatSuitePricing(suite: Suite): string {
   if (!suite.pricing) {
     return `    From $${suite.price}`;
   }
   const { weekdays, weekend } = suite.pricing;
   return [
-    `    Weekday  — ${fractionalLabel}: $${weekdays.fractional} | Overnight: $${weekdays.overnight} | Daily: $${weekdays.daily}`,
-    `    Weekend  — ${fractionalLabel}: $${weekend.fractional} | Overnight: $${weekend.overnight} | Daily: $${weekend.daily}`,
+    `    Weekday  — Fractional: $${weekdays.fractional} | Overnight: $${weekdays.overnight} | Daily: $${weekdays.daily}`,
+    `    Weekend  — Fractional: $${weekend.fractional} | Overnight: $${weekend.overnight} | Daily: $${weekend.daily}`,
   ].join('\n');
 }
 
@@ -237,13 +237,11 @@ function suiteLabel(config: MotelConfig, suite: Suite): string {
 function formatSuiteDetails(config: MotelConfig): string {
   const lines: string[] = [];
 
-  const fractionalLabel = config.fractionalHours ? `${config.fractionalHours} hours` : 'Fractional';
-
   for (const suite of config.suites) {
     lines.push(`#### ${suiteLabel(config, suite)}`);
     lines.push(`- Amenities: ${suite.amenities.join(', ')}`);
     lines.push('- Pricing:');
-    lines.push(formatSuitePricing(suite, fractionalLabel));
+    lines.push(formatSuitePricing(suite));
     lines.push('');
   }
 
