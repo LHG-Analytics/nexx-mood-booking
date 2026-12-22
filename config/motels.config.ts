@@ -1031,6 +1031,7 @@ export const motelsConfig: MotelsConfigMap = {
         label: 'Hialeah',
         coordinates: { lat: 25.826, lng: -80.272 },
         weekendOvernightStart: 'evening', // 11PM to 11AM every day
+        minimumAge: 21,
         heroImages: [
           '/assets/nexx/hialeah/nexx-suite/principal.webp',
           '/assets/nexx/hialeah/nexx-plus/principal.webp',

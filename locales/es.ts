@@ -120,7 +120,7 @@ export const es: Translation = {
     title: 'Información Importante',
     subtitle: 'Por favor, revise nuestras políticas antes de reservar',
     ageRequirement: {
-      title: 'Mayores de 18 Años',
+      title: 'Mayores de {age} Años',
       description: 'Identificación válida requerida al check-in',
     },
     occupancy: {
