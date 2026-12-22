@@ -189,15 +189,10 @@ export interface MotelConfig {
    * by unitId. Every suite then needs a unitId.
    */
   units?: MotelUnit[];
-  /**
-   * Check-in/check-out hours (24h clock, [start, end]) for motels whose daily
-   * and overnight stays differ from the network's default labels. Overnight
-   * applies to weekdays and weekends.
-   */
-  stayHours?: {
-    daily?: [number, number];
-    overnight?: [number, number];
-  };
+  /** Length of the fractional stay in hours; labels its price instead of "Fractional Rate" */
+  fractionalHours?: number;
+  /** The Hours card shows the open 24/7 notice instead of the weekday and weekend periods */
+  alwaysOpenNotice?: boolean;
 }
 
 /**
