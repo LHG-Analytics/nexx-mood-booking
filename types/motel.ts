@@ -189,8 +189,6 @@ export interface MotelConfig {
    * by unitId. Every suite then needs a unitId.
    */
   units?: MotelUnit[];
-  /** Length of the fractional stay in hours; labels its price instead of "Fractional Rate" */
-  fractionalHours?: number;
   /** The Hours card shows the open 24/7 notice instead of the weekday and weekend periods */
   alwaysOpenNotice?: boolean;
 }

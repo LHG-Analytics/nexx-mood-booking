@@ -8,7 +8,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { TiltedCard } from "./ui/tilted-card";
 import { useMotel } from "@/contexts/MotelContext";
-import { useLanguage, translateWithVars } from "@/contexts/LanguageContext";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { useUnit } from "@/contexts/UnitContext";
 import { getUnitContact, suitesForUnit } from "@/lib/units";
 
@@ -17,9 +17,6 @@ const SuiteCarousel = () => {
   const { t, locale } = useLanguage();
   const { unitId } = useUnit();
   const [isHovered, setIsHovered] = useState(false);
-  const priceLabel = config.fractionalHours
-    ? translateWithVars(t.suiteDetails.fractionalHoursRate, { hours: String(config.fractionalHours) })
-    : t.suites.priceLabel;
 
   // No autoplay. Each card is the primary call to action, and autoplay only
   // paused once the pointer was already inside the carousel — so on a 3s cycle it
@@ -190,7 +187,7 @@ const SuiteCarousel = () => {
                               ${suite.price}
                             </span>
                             <span className="text-[10px] text-muted-foreground xs:text-[11px] sm:text-xs md:text-sm">
-                              {priceLabel}
+                              {t.suites.priceLabel}
                               {/* Marker for the weekday footnote below the carousel */}
                               <span aria-hidden="true">*</span>
                             </span>
