@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getMotelConfigFromHostname } from "@/lib/getMotelConfig";
 import { headers } from "next/headers";
@@ -35,6 +36,34 @@ interface Suite {
   phone: string;
   overnightWeekendLabel: string; // Weekend overnight starts at 11PM or 2AM depending on the unit
   fractionalBookingWindows?: string; // Already formatted, e.g. "8 AM–11 AM, 4 PM–7 PM and 11 PM–2 AM"
+}
+
+// Without this the page inherits the home canonical and hreflang from the
+// locale layout. Same URLs as app/sitemap.ts.
+export async function generateMetadata({
+  params
+}: {
+  params: Promise<{ id: string; locale: string }>
+}): Promise<Metadata> {
+  const { id, locale } = await params;
+  const headersList = await headers();
+  const config = getMotelConfigFromHostname(headersList.get('host') || 'localhost');
+
+  if (!LOCALES.includes(locale as Locale) || !config.suites.some(s => s.id === id)) {
+    return {};
+  }
+
+  const urlFor = (l: string) => `https://${config.domain}/${l}/suites/${id}`;
+
+  return {
+    alternates: {
+      canonical: urlFor(locale),
+      languages: {
+        ...Object.fromEntries(LOCALES.map(l => [l, urlFor(l)])),
+        "x-default": urlFor('en-US'),
+      },
+    },
+  };
 }
 
 export default async function SuitePage({
