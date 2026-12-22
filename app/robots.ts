@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { headers } from 'next/headers';
-import { getMotelConfigFromHostname } from '@/lib/getMotelConfig';
+import { getMotelConfigFromHostname, isNoindexHost } from '@/lib/getMotelConfig';
 
 // Same crawlers the old static public/robots.txt allowed by name
 const NAMED_CRAWLERS = [
@@ -22,10 +22,11 @@ const NAMED_CRAWLERS = [
  */
 export default async function robots(): Promise<MetadataRoute.Robots> {
   const headersList = await headers();
-  const config = getMotelConfigFromHostname(headersList.get('host') || 'localhost');
+  const hostname = headersList.get('host') || 'localhost';
+  const config = getMotelConfigFromHostname(hostname);
 
   // A motel still being tested keeps every crawler out
-  if (config.seo.noindex) {
+  if (isNoindexHost(config, hostname)) {
     return { rules: [{ userAgent: '*', disallow: '/' }] };
   }
 
