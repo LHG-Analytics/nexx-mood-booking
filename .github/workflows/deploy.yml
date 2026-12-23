@@ -76,15 +76,28 @@ jobs:
               echo "All motels answer"
             }
 
+            # Download a compose file and refuse an incomplete one. curl stays out of a
+            # pipe so that its failure stops the deploy.
+            fetch_compose() {
+              curl -fsSL "$RAW/$1/$FILE" -o "$2.raw"
+              tr -d '\r' < "$2.raw" > "$2"
+              grep -q '^services:' "$2" && grep -q '^  motels-web:' "$2" || { echo "Invalid compose at $1"; exit 1; }
+            }
+
             cd /opt/stacks/unified
             check_motels
 
             # Sync the compose file. Stop if the server's copy was edited by hand:
             # it must match this commit or the one main was at before the push.
-            curl -fsSL "$RAW/${{ github.sha }}/$FILE" | tr -d '\r' > "$FILE.new"
+            fetch_compose "${{ github.sha }}" "$FILE.new"
+            # Older Docker versions have no "stack config"; there, a file that does not
+            # parse makes the deploy below fail, which restores the backup.
+            if docker stack --help | grep -qE '^ +config '; then
+              docker stack config -c "$FILE.new" > /dev/null
+            fi
             tr -d '\r' < "$FILE" > "$FILE.current"
             if ! cmp -s "$FILE.current" "$FILE.new"; then
-              curl -fsSL "$RAW/${{ github.event.before }}/$FILE" | tr -d '\r' > "$FILE.previous"
+              fetch_compose "${{ github.event.before }}" "$FILE.previous"
               if ! cmp -s "$FILE.current" "$FILE.previous"; then
                 echo "The server's $FILE differs from the repo. Nothing was changed."
                 diff "$FILE.previous" "$FILE.current" || true
@@ -98,8 +111,11 @@ jobs:
             docker pull ghcr.io/lhg-analytics/nexx-mood-booking:latest
 
             # Deploy unified stack
-            cat "$FILE.new" > "$FILE"
-            docker stack deploy -c "$FILE" motels --with-registry-auth
+            if ! { cat "$FILE.new" > "$FILE" && docker stack deploy -c "$FILE" motels --with-registry-auth; }; then
+              echo "Deploy failed, restoring the compose file"
+              cp -p "$BACKUP" "$FILE"
+              exit 1
+            fi
 
             # Wait for deployment
             sleep 20
