@@ -1062,6 +1062,7 @@ export const motelsConfig: MotelsConfigMap = {
         label: 'Hialeah',
         coordinates: { lat: 25.826, lng: -80.272 },
         weekendOvernightStart: 'evening', // 11PM to 11AM every day
+        minimumAge: 21,
         heroImages: [
           '/assets/nexx/hialeah/nexx-suite/principal.webp',
           '/assets/nexx/hialeah/nexx-plus/principal.webp',
@@ -1105,8 +1106,8 @@ export const motelsConfig: MotelsConfigMap = {
 
   // Unique Motel (Hialeah), moving from the Softo site at uniquemotel.com to
   // the NEXX LP system. Identity and photos were taken from that site on
-  // 2026-12-17 (sources in docs/brands/unique/SOURCES.md). Test only for now:
-  // noindex, no production domain mapped, no analytics IDs.
+  // 2026-12-17 (sources in docs/brands/unique/SOURCES.md). Indexable only on
+  // uniquemotel.com (test links stay noindex); no analytics IDs yet.
   unique: {
     id: 'unique',
     name: 'Unique Motel',
@@ -1311,8 +1312,8 @@ export const motelsConfig: MotelsConfigMap = {
       description: 'Unique Motel in Hialeah, FL: themed suites with jacuzzi, pool, pole dance and mood lighting, for short stays, overnight or by the day.',
       keywords: ['unique motel', 'motel unique', 'unique motel hialeah', 'hialeah motel', 'motel with pool miami', 'motel jacuzzi hialeah'],
       organizationName: 'Nexx Motels',
-      // Test phase: stay out of search engines until uniquemotel.com points here (stage 2)
-      noindex: true,
+      // Test links stay out of search engines
+      indexOnlyOnDomain: true,
     },
   },
 

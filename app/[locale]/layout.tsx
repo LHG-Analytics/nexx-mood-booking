@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import Script from "next/script";
-import { getMotelConfigFromHostname } from "@/lib/getMotelConfig";
+import { getMotelConfigFromHostname, isNoindexHost } from "@/lib/getMotelConfig";
 import { generateMotelSchema, generateOtherLocationSchemas } from "@/lib/schemaOrg";
 import { LOCALES, Locale } from "@/types/i18n";
 import { getTranslationByLocale } from "@/locales";
@@ -55,7 +55,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       },
     },
     // Motels still on a test host stay out of search engines
-    ...(config.seo.noindex && { robots: { index: false, follow: false } }),
+    ...(isNoindexHost(config, hostname) && { robots: { index: false, follow: false } }),
     // Only motels with a token get the tag, so it never leaks to another domain
     ...(config.seo.googleSiteVerification && {
       verification: { google: config.seo.googleSiteVerification },

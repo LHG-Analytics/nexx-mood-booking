@@ -27,6 +27,9 @@ const DOMAIN_TO_MOTEL: Record<string, MotelId> = {
   'aquamotel.com': 'aqua',
   'www.aquamotel.com': 'aqua',
 
+  'uniquemotel.com': 'unique',
+  'www.uniquemotel.com': 'unique',
+
   // Local development
   'localhost': 'nexx',
   '127.0.0.1': 'mood',
@@ -72,6 +75,15 @@ export function getMotelIdFromHostname(hostname: string): MotelId {
 export function getMotelConfigFromHostname(hostname: string): MotelConfig {
   const motelId = getMotelIdFromHostname(hostname);
   return motelsConfig[motelId];
+}
+
+/**
+ * Whether search engines must be kept out on this host: a motel flagged with
+ * indexOnlyOnDomain is only indexable on its production domain
+ */
+export function isNoindexHost(config: MotelConfig, hostname: string): boolean {
+  const host = hostname.split(':')[0].toLowerCase();
+  return !!config.seo.indexOnlyOnDomain && host !== config.domain && host !== `www.${config.domain}`;
 }
 
 /**
