@@ -153,6 +153,7 @@ export const pt: Translation = {
     weekdayPricing: 'Preços de Segunda a Sexta',
     weekendPricing: 'Preços de Fim de Semana',
     fractionalRate: 'Tarifa Fracionada',
+    alwaysOpen: 'ESTAMOS ABERTOS 24/7. PRONTOS PARA RECEBER VOCÊ!',
     dailyRate: 'Tarifa Diária (15h às 11h)',
     overnightWeekday: 'Pernoite (23h às 11h)',
     overnightWeekend: 'Pernoite (02h às 11h)',

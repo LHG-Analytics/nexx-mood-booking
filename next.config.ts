@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { uniqueRedirects } from "./config/uniqueRedirects";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
@@ -7,6 +8,8 @@ const nextConfig: NextConfig = {
   // folder as the workspace root, which decides what gets traced into the
   // standalone bundle we ship in Docker. Pin it to this project.
   outputFileTracingRoot: __dirname,
+  // Old Softo site pages, on Unique's hosts only
+  redirects: async () => uniqueRedirects,
   images: {
     formats: ["image/avif", "image/webp"],
     remotePatterns: [],

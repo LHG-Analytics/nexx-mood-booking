@@ -1,4 +1,35 @@
-import { MotelsConfigMap } from '@/types/motel';
+import type { MotelsConfigMap, SuitePricing } from '@/types/motel';
+
+// Team price table of 2026-12-22. Weekdays: Sunday 11PM to Friday 7AM; weekend: the rest
+const uniqueRates: Record<'soft' | 'unique' | 'unique-plus' | 'jacuzzi-vip' | '305' | 'pool', SuitePricing> = {
+  soft: {
+    weekdays: { fractional: 49, daily: 218, overnight: 109 },
+    weekend: { fractional: 52, daily: 238, overnight: 119 },
+  },
+  unique: {
+    weekdays: { fractional: 55, daily: 230, overnight: 115 },
+    weekend: { fractional: 59, daily: 250, overnight: 125 },
+  },
+  'unique-plus': {
+    weekdays: { fractional: 59, daily: 235, overnight: 118 },
+    weekend: { fractional: 62, daily: 258, overnight: 129 },
+  },
+  'jacuzzi-vip': {
+    weekdays: { fractional: 85, daily: 288, overnight: 144 },
+    weekend: { fractional: 89, daily: 318, overnight: 159 },
+  },
+  '305': {
+    weekdays: { fractional: 109, daily: 384, overnight: 192 },
+    weekend: { fractional: 119, daily: 398, overnight: 204 },
+  },
+  pool: {
+    weekdays: { fractional: 195, daily: 558, overnight: 279 },
+    weekend: { fractional: 219, daily: 598, overnight: 299 },
+  },
+};
+
+// Amenities every Unique suite has; each suite lists its own first
+const uniqueCommonAmenities = ['TV', 'RADIO', 'MINI BAR', 'MIRRORED CEILING', 'MOOD LIGHTING'];
 
 /**
  * Central configuration for all motels
@@ -1070,6 +1101,219 @@ export const motelsConfig: MotelsConfigMap = {
       googleSiteVerification: 'Q8xw-RAqtoEPteuHsnGyTu5me-ZTamr99FRFuR2pq1s',
       googleAnalytics: 'G-FJXEDTW5WE',
       googleTagManager: 'GTM-W64BLFQG',
+    },
+  },
+
+  // Unique Motel (Hialeah), moving from the Softo site at uniquemotel.com to
+  // the NEXX LP system. Identity and photos were taken from that site on
+  // 2026-12-17 (sources in docs/brands/unique/SOURCES.md). Indexable only on
+  // uniquemotel.com (test links stay noindex); no analytics IDs yet.
+  unique: {
+    id: 'unique',
+    name: 'Unique Motel',
+    displayName: 'UNIQUE MOTEL',
+    domain: 'uniquemotel.com',
+
+    // Colours from the uniquemotel.com CSS variables (hex in comments)
+    theme: {
+      light: {
+        primary: '263 41% 45%', // #6844A3 primary button
+        accent: '302 54% 42%', // #A331A0 button hover
+        background: '0 0% 100%',
+        foreground: '269 34% 25%', // #3F2A56 body text
+        muted: '270 20% 96%',
+        mutedForeground: '300 9% 40%', // #705E70 secondary text
+        border: '270 15% 88%',
+        ring: '263 41% 45%',
+      },
+      dark: {
+        primary: '263 34% 73%', // #B4A2D1 lilac accent
+        accent: '301 60% 71%', // #E189DF pink accent
+        background: '300 4% 11%', // #1D1B1D header/hero
+        foreground: '0 0% 98%',
+        muted: '300 5% 16%',
+        mutedForeground: '270 10% 70%',
+        border: '300 5% 20%',
+        ring: '263 34% 73%',
+      },
+      custom: {
+        motelPink: '301 60% 71%', // #E189DF
+        motelPurple: '263 41% 45%', // #6844A3
+        adaPurple: '263 41% 45%',
+        checkIn: '48 96% 53%',
+        checkOut: '263 41% 45%',
+        services: '25 95% 53%',
+        price: '263 41% 45%',
+      },
+    },
+
+    assets: {
+      logo: {
+        light: '/assets/unique/logo-light.webp',
+        dark: '/assets/unique/logo-dark.webp',
+      },
+      heroImages: [
+        '/assets/unique/suite-jacuzzi-vip/principal.webp',
+        '/assets/unique/suite-pool/principal.webp',
+        '/assets/unique/suite-unique-plus/principal.webp',
+        '/assets/unique/suite-soft/principal.webp',
+      ],
+      favicon: '/assets/unique/favicon/favicon-32x32.png',
+    },
+
+    suites: [
+      {
+        id: 'soft',
+        name: 'Unique Soft',
+        image: '/assets/unique/suite-soft/principal.webp',
+        images: [
+          '/assets/unique/suite-soft/principal.webp',
+          '/assets/unique/suite-soft/room-1.webp',
+          '/assets/unique/suite-soft/room-2.webp',
+          '/assets/unique/suite-soft/room-3.webp',
+          '/assets/unique/suite-soft/room-4.webp',
+          '/assets/unique/suite-soft/room-5.webp',
+          '/assets/unique/suite-soft/room-6.webp',
+          '/assets/unique/suite-soft/room-7.webp',
+        ],
+        price: uniqueRates.soft.weekdays.fractional,
+        rating: 5,
+        amenities: ['ONE SHOWER', ...uniqueCommonAmenities],
+        pricing: uniqueRates.soft,
+      },
+      {
+        id: 'unique',
+        name: 'Unique Suite',
+        image: '/assets/unique/suite-unique/principal.webp',
+        images: [
+          '/assets/unique/suite-unique/principal.webp',
+          '/assets/unique/suite-unique/room-1.webp',
+          '/assets/unique/suite-unique/room-2.webp',
+          '/assets/unique/suite-unique/room-3.webp',
+          '/assets/unique/suite-unique/room-4.webp',
+          '/assets/unique/suite-unique/room-5.webp',
+          '/assets/unique/suite-unique/room-6.webp',
+          '/assets/unique/suite-unique/room-7.webp',
+        ],
+        price: uniqueRates.unique.weekdays.fractional,
+        rating: 5,
+        amenities: ['ONE SHOWER', 'LOVE SEAT', 'POLE DANCE', ...uniqueCommonAmenities],
+        pricing: uniqueRates.unique,
+      },
+      {
+        id: 'unique-plus',
+        name: 'Unique Plus',
+        image: '/assets/unique/suite-unique-plus/principal.webp',
+        images: [
+          '/assets/unique/suite-unique-plus/principal.webp',
+          '/assets/unique/suite-unique-plus/room-1.webp',
+          '/assets/unique/suite-unique-plus/room-2.webp',
+          '/assets/unique/suite-unique-plus/room-3.webp',
+          '/assets/unique/suite-unique-plus/room-4.webp',
+          '/assets/unique/suite-unique-plus/room-5.webp',
+          '/assets/unique/suite-unique-plus/room-6.webp',
+          '/assets/unique/suite-unique-plus/room-7.webp',
+          '/assets/unique/suite-unique-plus/room-8.webp',
+        ],
+        price: uniqueRates['unique-plus'].weekdays.fractional,
+        rating: 5,
+        amenities: ['DOUBLE SHOWER', 'LOVE SEAT', 'POLE DANCE', ...uniqueCommonAmenities],
+        pricing: uniqueRates['unique-plus'],
+      },
+      {
+        id: 'jacuzzi-vip',
+        name: 'Jacuzzi VIP',
+        image: '/assets/unique/suite-jacuzzi-vip/principal.webp',
+        images: [
+          '/assets/unique/suite-jacuzzi-vip/principal.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-1.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-2.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-3.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-4.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-5.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-6.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-7.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-8.webp',
+          '/assets/unique/suite-jacuzzi-vip/room-9.webp',
+        ],
+        price: uniqueRates['jacuzzi-vip'].weekdays.fractional,
+        rating: 5,
+        amenities: ['DOUBLE SHOWER', 'LOVE SEAT', 'POLE DANCE', 'JACUZZI', 'PRIVATE GARAGE', ...uniqueCommonAmenities],
+        pricing: uniqueRates['jacuzzi-vip'],
+      },
+      {
+        id: '305',
+        name: 'Suite 305',
+        image: '/assets/unique/suite-305/principal.webp',
+        images: [
+          '/assets/unique/suite-305/principal.webp',
+          '/assets/unique/suite-305/room-1.webp',
+          '/assets/unique/suite-305/room-2.webp',
+          '/assets/unique/suite-305/room-3.webp',
+          '/assets/unique/suite-305/room-4.webp',
+          '/assets/unique/suite-305/room-5.webp',
+          '/assets/unique/suite-305/room-6.webp',
+          '/assets/unique/suite-305/room-7.webp',
+          '/assets/unique/suite-305/room-8.webp',
+        ],
+        price: uniqueRates['305'].weekdays.fractional,
+        rating: 5,
+        amenities: ['DOUBLE SHOWER', 'LOVE SEAT', 'POLE DANCE', 'JACUZZI', 'MODERN DECORATION', ...uniqueCommonAmenities],
+        pricing: uniqueRates['305'],
+      },
+      {
+        id: 'pool',
+        name: 'Pool Suite',
+        image: '/assets/unique/suite-pool/principal.webp',
+        images: [
+          '/assets/unique/suite-pool/principal.webp',
+          '/assets/unique/suite-pool/room-1.webp',
+          '/assets/unique/suite-pool/room-2.webp',
+          '/assets/unique/suite-pool/room-3.webp',
+          '/assets/unique/suite-pool/room-4.webp',
+          '/assets/unique/suite-pool/room-5.webp',
+          '/assets/unique/suite-pool/room-6.webp',
+          '/assets/unique/suite-pool/room-7.webp',
+          '/assets/unique/suite-pool/room-8.webp',
+          '/assets/unique/suite-pool/room-9.webp',
+        ],
+        price: uniqueRates.pool.weekdays.fractional,
+        rating: 5,
+        amenities: ['DOUBLE SHOWER', 'LOVE SEAT', 'POLE DANCE', 'SWIMMING POOL', 'PRIVATE GARAGE', ...uniqueCommonAmenities],
+        pricing: uniqueRates.pool,
+      },
+    ],
+
+    contact: {
+      address: {
+        street: '555 E Okeechobee Rd',
+        city: 'Hialeah',
+        state: 'FL',
+        zip: '33010',
+        full: '555 E Okeechobee Rd, Hialeah, FL 33010',
+      },
+      phone: '(305) 887-8756',
+      // Same inbox as the rest of the network; the Softo site only lists
+      // info@unique.com (another company's domain) in its privacy policy
+      email: 'marketing@nexxmotels.com',
+      instagram: '@uniquemotel',
+      instagramUrl: 'https://www.instagram.com/uniquemotel',
+      mapsUrl: 'https://maps.google.com/?q=555+E+Okeechobee+Rd,+Hialeah,+FL+33010',
+      hours: '24/7',
+    },
+
+    minimumAge: 21,
+    importantInfoExtras: ['flexibleRates'],
+
+    alwaysOpenNotice: true,
+
+    seo: {
+      title: 'UNIQUE Motel - The Best of Miami',
+      description: 'Unique Motel in Hialeah, FL: themed suites with jacuzzi, pool, pole dance and mood lighting, for short stays, overnight or by the day.',
+      keywords: ['unique motel', 'motel unique', 'unique motel hialeah', 'hialeah motel', 'motel with pool miami', 'motel jacuzzi hialeah'],
+      organizationName: 'Nexx Motels',
+      // Test links stay out of search engines
+      indexOnlyOnDomain: true,
     },
   },
 

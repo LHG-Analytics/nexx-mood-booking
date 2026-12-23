@@ -119,6 +119,23 @@ const MOTEL_CONTEXT: Record<string, {
     ],
   },
 
+  unique: {
+    bestFor: [
+      'Couples in Hialeah looking for themed suites with jacuzzi or a private pool',
+      'Short stays (fractional), overnight or full-day rentals',
+      'Suites with pole dance, love seat and mood lighting',
+    ],
+    marketPosition:
+      'Unique Motel on E Okeechobee Rd in Hialeah offers six themed suites, from Unique Soft to the Pool Suite with its own swimming pool. Part of the Nexx Motels network.',
+    nearbyAreas: ['Hialeah', 'Miami Springs', 'Miami Lakes', 'Doral'],
+    faq: [
+      {
+        q: 'Is there a motel with a private pool in Hialeah?',
+        a: 'Yes — the Pool Suite at Unique Motel, 555 E Okeechobee Rd, has a private swimming pool.',
+      },
+    ],
+  },
+
   nexx: {
     bestFor: [
       "Couples in Hialeah, Miami Lakes, or Doral area",

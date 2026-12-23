@@ -153,6 +153,7 @@ export const es: Translation = {
     weekdayPricing: 'Precios Entre Semana',
     weekendPricing: 'Precios de Fin de Semana',
     fractionalRate: 'Tarifa Fraccionada',
+    alwaysOpen: '¡ESTAMOS ABIERTOS 24/7. LISTOS PARA RECIBIRTE!',
     dailyRate: 'Tarifa Diaria (15h a 11h)',
     overnightWeekday: 'Nocturno (23h a 11h)',
     overnightWeekend: 'Nocturno (02h a 11h)',

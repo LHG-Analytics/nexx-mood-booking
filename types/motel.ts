@@ -3,7 +3,7 @@
  * Defines the structure for each motel's configuration
  */
 
-export type MotelId = 'mood' | 'yes' | 'calle8' | 'scape' | 'nexx' | 'aqua';
+export type MotelId = 'mood' | 'yes' | 'calle8' | 'scape' | 'nexx' | 'aqua' | 'unique';
 
 /**
  * Theme colors in HSL format (hue saturation lightness)
@@ -159,6 +159,8 @@ export interface MotelSEO {
   keywords: string[];
   organizationName?: string; // Group the motel belongs to, emitted as a Schema.org Organization
   googleSiteVerification?: string; // Search Console meta tag token for this motel's domain
+  /** Keep this motel out of search engines (robots noindex + robots.txt Disallow) on any host other than its domain or www., e.g. test links */
+  indexOnlyOnDomain?: boolean;
   googleAnalytics?: string; // Google Analytics ID (e.g., G-HT367PH646)
   googleTagManager?: string; // Google Tag Manager ID (e.g., GTM-MD7LXG3S)
 }
@@ -191,6 +193,8 @@ export interface MotelConfig {
    * by unitId. Every suite then needs a unitId.
    */
   units?: MotelUnit[];
+  /** The Hours card shows the open 24/7 notice instead of the weekday and weekend periods */
+  alwaysOpenNotice?: boolean;
 }
 
 /**

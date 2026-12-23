@@ -1,12 +1,13 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Star, ArrowLeft, Tv, Radio, Droplets, Wine, Users, Sofa, Bath, Frame, Cross, ZoomIn, ChevronLeft, ChevronRight, Lightbulb } from "lucide-react";
+import { Star, ArrowLeft, Tv, Radio, Droplets, Wine, Users, Sofa, Bath, Frame, Cross, ZoomIn, ChevronLeft, ChevronRight, Lightbulb, Car, Waves, Palette } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useCallback, useRef, useEffect } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import { useLanguage, translateWithVars } from "@/contexts/LanguageContext";
+import { useMotel } from "@/contexts/MotelContext";
 import Footer from "@/components/Footer";
 import { PhotoLightbox } from "@/components/PhotoLightbox";
 import { getImageAlt } from "@/lib/imageAlt";
@@ -64,10 +65,14 @@ const amenityIcons: Record<string, React.ComponentType<{ className?: string }>> 
   "MIRRORED CEILING": Frame,
   "BONDAGE CROSS": Cross,
   "MOOD LIGHTING": Lightbulb,
+  "PRIVATE GARAGE": Car,
+  "SWIMMING POOL": Waves,
+  "MODERN DECORATION": Palette,
 };
 
 export default function SuiteDetailsClient({ suite }: { suite: Suite }) {
   const { t, locale, language } = useLanguage();
+  const config = useMotel();
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
   const thumbnailRefs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -275,8 +280,14 @@ export default function SuiteDetailsClient({ suite }: { suite: Suite }) {
               >
                 <h2 className="mb-2 text-xl font-bold text-foreground sm:mb-3 sm:text-2xl md:mb-4 md:text-3xl">{t.suiteDetails.hours}</h2>
                 <div className="space-y-2 sm:space-y-3">
-                  <p className="text-sm text-muted-foreground sm:text-base md:text-lg">{suite.hours.weekdays}</p>
-                  <p className="text-sm text-muted-foreground sm:text-base md:text-lg">{suite.hours.weekend}</p>
+                  {config.alwaysOpenNotice ? (
+                    <p className="text-sm text-foreground sm:text-base md:text-lg">{t.suiteDetails.alwaysOpen}</p>
+                  ) : (
+                    <>
+                      <p className="text-sm text-muted-foreground sm:text-base md:text-lg">{suite.hours.weekdays}</p>
+                      <p className="text-sm text-muted-foreground sm:text-base md:text-lg">{suite.hours.weekend}</p>
+                    </>
+                  )}
                   {suite.fractionalBookingWindows && (
                     <p className="text-sm text-foreground sm:text-base md:text-lg">
                       {translateWithVars(t.suiteDetails.fractionalBookingWindows, { windows: suite.fractionalBookingWindows })}

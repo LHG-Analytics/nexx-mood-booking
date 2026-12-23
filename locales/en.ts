@@ -27,8 +27,8 @@ export const en = {
   suites: {
     title: 'Our Suites',
     subtitle: 'Discover comfort and luxury in our carefully designed suites',
-    // Don't name the stay length here: the price is for a fractional stay,
-    // whatever its duration at each motel.
+    // Never name the stay length in hours, here or anywhere on the site (US
+    // policy, 2026-12-22). tests/stay-length.test.ts checks it.
     priceLabel: 'Fractional rate',
     weekdayNote: '* Rates shown are for weekdays. Weekend rates differ.',
     viewButton: 'VIEW →',
@@ -153,6 +153,7 @@ export const en = {
     weekdayPricing: 'Weekday Pricing',
     weekendPricing: 'Weekend Pricing',
     fractionalRate: 'Fractional Rate',
+    alwaysOpen: 'WE ARE OPEN 24/7. READY TO WELCOME YOU!',
     dailyRate: 'Daily Rate (3PM to 11AM)',
     overnightWeekday: 'Overnight (11PM to 11AM)',
     overnightWeekend: 'Overnight (2AM to 11AM)',
