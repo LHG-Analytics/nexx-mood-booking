@@ -58,16 +58,59 @@ jobs:
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           port: ${{ secrets.SSH_PORT || 22 }}
           script: |
+            set -eu
+            RAW=https://raw.githubusercontent.com/${{ github.repository }}
+            FILE=docker-compose.unified.yml
+            SERVICE=motels_motels-web
+
+            # Every motel already live must answer, before and after the deploy
+            check_motels() {
+              for d in motelmood.com yesmotels.com motelcalle8.com motelscape.com motelnexx.com; do
+                ok=
+                for i in 1 2 3 4 5 6; do
+                  if [ "$(curl -s -m 10 -o /dev/null -w '%{http_code}' "https://$d/en-US" || true)" = 200 ]; then ok=1; break; fi
+                  sleep 5
+                done
+                [ -n "$ok" ] || { echo "DOWN: $d"; return 1; }
+              done
+              echo "All motels answer"
+            }
+
+            cd /opt/stacks/unified
+            check_motels
+
+            # Sync the compose file. Stop if the server's copy was edited by hand:
+            # it must match this commit or the one main was at before the push.
+            curl -fsSL "$RAW/${{ github.sha }}/$FILE" | tr -d '\r' > "$FILE.new"
+            tr -d '\r' < "$FILE" > "$FILE.current"
+            if ! cmp -s "$FILE.current" "$FILE.new"; then
+              curl -fsSL "$RAW/${{ github.event.before }}/$FILE" | tr -d '\r' > "$FILE.previous"
+              if ! cmp -s "$FILE.current" "$FILE.previous"; then
+                echo "The server's $FILE differs from the repo. Nothing was changed."
+                diff "$FILE.previous" "$FILE.current" || true
+                exit 1
+              fi
+            fi
+            BACKUP="$FILE.bak-$(date +%Y%m%d-%H%M%S)"
+            cp -p "$FILE" "$BACKUP"
+
             # Pull latest image
             docker pull ghcr.io/lhg-analytics/nexx-mood-booking:latest
 
             # Deploy unified stack
-            cd /opt/stacks/unified
-            docker stack deploy -c docker-compose.unified.yml motels --with-registry-auth
+            cat "$FILE.new" > "$FILE"
+            docker stack deploy -c "$FILE" motels --with-registry-auth
 
             # Wait for deployment
-            sleep 10
+            sleep 20
+
+            if ! check_motels; then
+              echo "Rolling back"
+              cp -p "$BACKUP" "$FILE"
+              docker service rollback "$SERVICE"
+              exit 1
+            fi
 
             # Show service status
             docker service ls | grep motels
-            docker service ps motels_motels-web --no-trunc
+            docker service ps "$SERVICE" --no-trunc
