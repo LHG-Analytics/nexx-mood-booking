@@ -190,7 +190,8 @@ export interface MotelConfig {
   minimumAge?: 18 | 21;
   /**
    * This motel's own name for the fractional rate, per language, on the suite
-   * cards and price tables. Languages left out keep the shared locale text.
+   * cards, where it comes before the price, and price tables. Languages left
+   * out keep the shared locale text, after the price.
    */
   fractionalRateLabel?: Partial<Record<Language, string>>;
   importantInfoExtras?: ImportantInfoExtra[]; // Extra Important Info cards for this motel

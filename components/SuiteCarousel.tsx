@@ -16,6 +16,7 @@ const SuiteCarousel = () => {
   const config = useMotel();
   const { t, locale, language } = useLanguage();
   const { unitId } = useUnit();
+  const ownRateLabel = config.fractionalRateLabel?.[language];
   const [isHovered, setIsHovered] = useState(false);
 
   // No autoplay. Each card is the primary call to action, and autoplay only
@@ -182,16 +183,34 @@ const SuiteCarousel = () => {
                         </div>
 
                         <div className="mt-3 flex flex-col gap-2 xs:mt-4 xs:gap-2.5 sm:mt-5 sm:flex-row sm:items-center sm:justify-between">
-                          <div className="flex items-baseline gap-1 xs:gap-1.5">
-                            <span className="text-lg font-bold text-foreground xs:text-xl sm:text-2xl md:text-3xl">
-                              ${suite.price}
-                            </span>
-                            <span className="text-[10px] text-muted-foreground xs:text-[11px] sm:text-xs md:text-sm">
-                              {config.fractionalRateLabel?.[language] ?? t.suites.priceLabel}
-                              {/* Marker for the weekday footnote below the carousel */}
-                              <span aria-hidden="true">*</span>
-                            </span>
-                          </div>
+                          {ownRateLabel ? (
+                            // The motel's own label leads into the price ("Day use
+                            // starting at $69*"). Last baseline: when the label
+                            // wraps, the price sits on its final line.
+                            <div className="flex gap-1 [align-items:last_baseline] xs:gap-1.5">
+                              <span className="text-[10px] text-muted-foreground xs:text-[11px] sm:text-xs md:text-sm">
+                                {ownRateLabel}
+                              </span>
+                              <span className="whitespace-nowrap">
+                                <span className="text-lg font-bold text-foreground xs:text-xl sm:text-2xl md:text-3xl">
+                                  ${suite.price}
+                                </span>
+                                {/* Marker for the weekday footnote below the carousel */}
+                                <span aria-hidden="true" className="text-[10px] text-muted-foreground xs:text-[11px] sm:text-xs md:text-sm">*</span>
+                              </span>
+                            </div>
+                          ) : (
+                            <div className="flex items-baseline gap-1 xs:gap-1.5">
+                              <span className="text-lg font-bold text-foreground xs:text-xl sm:text-2xl md:text-3xl">
+                                ${suite.price}
+                              </span>
+                              <span className="text-[10px] text-muted-foreground xs:text-[11px] sm:text-xs md:text-sm">
+                                {t.suites.priceLabel}
+                                {/* Marker for the weekday footnote below the carousel */}
+                                <span aria-hidden="true">*</span>
+                              </span>
+                            </div>
+                          )}
                           {/* A span, not a nested link: the card itself is the
                               anchor, and an <a> inside an <a> is invalid HTML.
                               It reacts to group-hover so hovering anywhere on
