@@ -14,7 +14,7 @@ import { getUnitContact, suitesForUnit } from "@/lib/units";
 
 const SuiteCarousel = () => {
   const config = useMotel();
-  const { t, locale } = useLanguage();
+  const { t, locale, language } = useLanguage();
   const { unitId } = useUnit();
   const [isHovered, setIsHovered] = useState(false);
 
@@ -187,7 +187,7 @@ const SuiteCarousel = () => {
                               ${suite.price}
                             </span>
                             <span className="text-[10px] text-muted-foreground xs:text-[11px] sm:text-xs md:text-sm">
-                              {t.suites.priceLabel}
+                              {config.fractionalRateLabel?.[language] ?? t.suites.priceLabel}
                               {/* Marker for the weekday footnote below the carousel */}
                               <span aria-hidden="true">*</span>
                             </span>

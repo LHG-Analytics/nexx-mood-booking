@@ -3,6 +3,8 @@
  * Defines the structure for each motel's configuration
  */
 
+import type { Language } from './i18n';
+
 export type MotelId = 'mood' | 'yes' | 'calle8' | 'scape' | 'nexx' | 'aqua' | 'unique';
 
 /**
@@ -186,6 +188,11 @@ export interface MotelConfig {
   seo: MotelSEO;
   /** Minimum age to rent a suite; 18 when not set */
   minimumAge?: 18 | 21;
+  /**
+   * This motel's own name for the fractional rate, per language, on the suite
+   * cards and price tables. Languages left out keep the shared locale text.
+   */
+  fractionalRateLabel?: Partial<Record<Language, string>>;
   importantInfoExtras?: ImportantInfoExtra[]; // Extra Important Info cards for this motel
   /**
    * Locations with their own suites (see MotelUnit). The first is the default and
