@@ -229,6 +229,7 @@ export const motelsConfig: MotelsConfigMap = {
     name: 'Yes Motel',
     displayName: 'YES MOTEL',
     domain: 'yesmotels.com',
+    fractionalRateLabel: { en: 'Day use starting at' },
 
     theme: {
       light: {
@@ -569,6 +570,7 @@ export const motelsConfig: MotelsConfigMap = {
     name: 'Scape Motel',
     displayName: 'SCAPE MOTEL',
     domain: 'motelscape.com',
+    fractionalRateLabel: { en: 'Day use starting at' },
 
     theme: {
       light: {
